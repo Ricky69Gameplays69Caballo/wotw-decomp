@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXInitTexObj",
+    "address": 2148168528,
+    "size": 588
+  },
+  {
+    "name": "GXInitTexObjCI",
+    "address": 2148169116,
+    "size": 72
+  },
+  {
+    "name": "GXGetTexObjFmt",
+    "address": 2148169544,
+    "size": 8
+  },
+  {
+    "name": "GXGetTexObjMipMap",
+    "address": 2148169552,
+    "size": 24
+  },
+  {
+    "name": "GXLoadTexObjPreLoaded",
+    "address": 2148169576,
+    "size": 380
+  },
+  {
+    "name": "GXLoadTexObj",
+    "address": 2148169956,
+    "size": 84
+  },
+  {
+    "name": "GXLoadTlut",
+    "address": 2148170096,
+    "size": 152
+  },
+  {
+    "name": "__SetSURegs",
+    "address": 2148170660,
+    "size": 160
+  },
+  {
+    "name": "__GXSetSUTexRegs",
+    "address": 2148170820,
+    "size": 380
+  },
+  {
+    "name": "__GXSetTmemConfig",
+    "address": 2148171200,
+    "size": 852
+  },
+  {
+    "name": "__GXSetGenMode",
+    "address": 2148163596,
+    "size": 36
+  },
+  {
+    "name": "GXSetDispCopySrc",
+    "address": 2148163632,
+    "size": 124
+  },
+  {
+    "name": "GXSetTexCopySrc",
+    "address": 2148163756,
+    "size": 124
+  },
+  {
+    "name": "GXSetDispCopyDst",
+    "address": 2148163880,
+    "size": 52
+  },
+  {
+    "name": "GXSetTexCopyDst",
+    "address": 2148163932,
+    "size": 304
+  },
+  {
+    "name": "PSR_ReturnIndependentShaderFromID",
+    "address": 2148232228,
+    "size": 164
+  }
+]

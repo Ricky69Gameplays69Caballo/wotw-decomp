@@ -1,0 +1,162 @@
+[
+  {
+    "name": "GXGetYScaleFactor",
+    "address": 2148164360,
+    "size": 568
+  },
+  {
+    "name": "__OSSetExceptionHandler",
+    "address": 2148044296,
+    "size": 28
+  },
+  {
+    "name": "__OSGetExceptionHandler",
+    "address": 2148044324,
+    "size": 20
+  },
+  {
+    "name": "__OSGetDIConfig",
+    "address": 2148044672,
+    "size": 20
+  },
+  {
+    "name": "OSCreateAlarm",
+    "address": 2148044824,
+    "size": 16
+  },
+  {
+    "name": "OSSetCurrentHeap",
+    "address": 2148047168,
+    "size": 16
+  },
+  {
+    "name": "OSGetCurrentContext",
+    "address": 2148049908,
+    "size": 12
+  },
+  {
+    "name": "OSClearContext",
+    "address": 2148050272,
+    "size": 36
+  },
+  {
+    "name": "__OSSetInterruptHandler",
+    "address": 2148053164,
+    "size": 28
+  },
+  {
+    "name": "__OSGetInterruptHandler",
+    "address": 2148053192,
+    "size": 20
+  },
+  {
+    "name": "OSInitThreadQueue",
+    "address": 2148061160,
+    "size": 16
+  },
+  {
+    "name": "OSGetCurrentThread",
+    "address": 2148061176,
+    "size": 12
+  },
+  {
+    "name": "OSDisableScheduler",
+    "address": 2148061188,
+    "size": 64
+  },
+  {
+    "name": "SIIsChanBusy",
+    "address": 2148077256,
+    "size": 60
+  },
+  {
+    "name": "func_80091544",
+    "address": 2148078916,
+    "size": 152
+  },
+  {
+    "name": "SIGetStatus",
+    "address": 2148080220,
+    "size": 124
+  },
+  {
+    "name": "SISetXY",
+    "address": 2148080380,
+    "size": 108
+  },
+  {
+    "name": "SIEnablePolling",
+    "address": 2148080488,
+    "size": 156
+  },
+  {
+    "name": "SIDisablePolling",
+    "address": 2148080644,
+    "size": 108
+  },
+  {
+    "name": "func_800CAA4C",
+    "address": 2148313676,
+    "size": 60
+  },
+  {
+    "name": "func_800CA6A4",
+    "address": 2148312740,
+    "size": 52
+  },
+  {
+    "name": "func_800CA774",
+    "address": 2148312948,
+    "size": 52
+  },
+  {
+    "name": "func_800CA14C",
+    "address": 2148311372,
+    "size": 180
+  },
+  {
+    "name": "func_800CA200",
+    "address": 2148311552,
+    "size": 180
+  },
+  {
+    "name": "func_800CA300",
+    "address": 2148311808,
+    "size": 148
+  },
+  {
+    "name": "func_800CA5B0",
+    "address": 2148312496,
+    "size": 228
+  },
+  {
+    "name": "func_800CA508",
+    "address": 2148312328,
+    "size": 168
+  },
+  {
+    "name": "func_800CA0D8",
+    "address": 2148311256,
+    "size": 116
+  },
+  {
+    "name": "DSPCancelTask",
+    "address": 2148338440,
+    "size": 64
+  },
+  {
+    "name": "func_800D0B48",
+    "address": 2148338504,
+    "size": 200
+  },
+  {
+    "name": "SISetCommand",
+    "address": 2148080344,
+    "size": 20
+  },
+  {
+    "name": "SITransferCommands",
+    "address": 2148080364,
+    "size": 16
+  }
+]

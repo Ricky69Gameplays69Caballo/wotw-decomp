@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXSetNumTexGens",
+    "address": 2148160908,
+    "size": 60
+  },
+  {
+    "name": "GXSetCullMode",
+    "address": 2148163476,
+    "size": 68
+  },
+  {
+    "name": "GXSetCoPlanar",
+    "address": 2148163544,
+    "size": 52
+  },
+  {
+    "name": "GXSetScissor",
+    "address": 2148175360,
+    "size": 120
+  },
+  {
+    "name": "GXSetScissorBoxOffset",
+    "address": 2148175480,
+    "size": 64
+  },
+  {
+    "name": "GXSetClipMode",
+    "address": 2148175544,
+    "size": 40
+  },
+  {
+    "name": "GXSetBlendMode",
+    "address": 2148181548,
+    "size": 84
+  },
+  {
+    "name": "GXSetColorUpdate",
+    "address": 2148181632,
+    "size": 44
+  },
+  {
+    "name": "GXSetAlphaUpdate",
+    "address": 2148181676,
+    "size": 44
+  },
+  {
+    "name": "GXSetZMode",
+    "address": 2148181720,
+    "size": 52
+  },
+  {
+    "name": "GXSetZCompLoc",
+    "address": 2148181772,
+    "size": 52
+  },
+  {
+    "name": "GXSetPixelFmt",
+    "address": 2148181824,
+    "size": 212
+  },
+  {
+    "name": "GXSetDither",
+    "address": 2148182036,
+    "size": 44
+  },
+  {
+    "name": "GXSetDstAlpha",
+    "address": 2148182080,
+    "size": 60
+  },
+  {
+    "name": "GXSetFieldMask",
+    "address": 2148182140,
+    "size": 56
+  },
+  {
+    "name": "GXSetFieldMode",
+    "address": 2148182196,
+    "size": 120
+  }
+]

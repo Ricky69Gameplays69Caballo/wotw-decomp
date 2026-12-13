@@ -1,0 +1,82 @@
+[
+  {
+    "name": "func_800B9AF8",
+    "address": 2148244216,
+    "size": 140
+  },
+  {
+    "name": "func_800B2870",
+    "address": 2148214896,
+    "size": 88
+  },
+  {
+    "name": "func_800B28C8",
+    "address": 2148214984,
+    "size": 44
+  },
+  {
+    "name": "func_800B0A28",
+    "address": 2148207144,
+    "size": 144
+  },
+  {
+    "name": "func_800B4A48",
+    "address": 2148223560,
+    "size": 276
+  },
+  {
+    "name": "func_800B4BB0",
+    "address": 2148223920,
+    "size": 436
+  },
+  {
+    "name": "C_MTXOrtho",
+    "address": 2148310912,
+    "size": 156
+  },
+  {
+    "name": "func_800B7F78",
+    "address": 2148237176,
+    "size": 12
+  },
+  {
+    "name": "func_800B6E08",
+    "address": 2148232712,
+    "size": 12
+  },
+  {
+    "name": "func_800B40C4",
+    "address": 2148221124,
+    "size": 312
+  },
+  {
+    "name": "func_800B8088",
+    "address": 2148237448,
+    "size": 404
+  },
+  {
+    "name": "func_800B821C",
+    "address": 2148237852,
+    "size": 44
+  },
+  {
+    "name": "ResetRoundTickCounter",
+    "address": 2147655384,
+    "size": 16
+  },
+  {
+    "name": "TIME_ResetAll__Fv",
+    "address": 2147655400,
+    "size": 32
+  },
+  {
+    "name": "TIME_GetElapsedGameTime__Fv",
+    "address": 2147655664,
+    "size": 12
+  },
+  {
+    "name": "CHR_ReturnNumberOfFrames",
+    "address": 2148201472,
+    "size": 36
+  }
+]

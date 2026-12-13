@@ -1,0 +1,2746 @@
+{
+  "func_80077A48": {
+    "address": 2147973704,
+    "size": 704
+  },
+  "func_8006C2DC": {
+    "address": 2147926748,
+    "size": 612
+  },
+  "func_8007776C": {
+    "address": 2147972972,
+    "size": 628
+  },
+  "ResetPowerup__12CPlayerStats": {
+    "address": 2147778064,
+    "size": 28
+  },
+  "func_80044A54": {
+    "address": 2147764820,
+    "size": 296
+  },
+  "func_800621A4": {
+    "address": 2147885476,
+    "size": 536
+  },
+  "Render__4COSD": {
+    "address": 2147899728,
+    "size": 676
+  },
+  "func_80061ACC": {
+    "address": 2147883724,
+    "size": 728
+  },
+  "func_8006093C": {
+    "address": 2147879228,
+    "size": 784
+  },
+  "func_800612E4": {
+    "address": 2147881700,
+    "size": 808
+  },
+  "OSD_EventHandler__FUiUiUi": {
+    "address": 2147872780,
+    "size": 816
+  },
+  "RenderHead2__4COSDUc": {
+    "address": 2147896344,
+    "size": 836
+  },
+  "func_800488A4": {
+    "address": 2147780772,
+    "size": 844
+  },
+  "ProcessBouncingText__4COSD": {
+    "address": 2147876028,
+    "size": 872
+  },
+  "ProcessInputToGetNewAnim__11CPlayerAnimUlUc": {
+    "address": 2147718332,
+    "size": 908
+  },
+  "ComputeFadeLevels__4COSDUc": {
+    "address": 2147877700,
+    "size": 972
+  },
+  "InitialisePauseMenu__4COSDUc": {
+    "address": 2147889528,
+    "size": 976
+  },
+  "RenderHead1__4COSDUc": {
+    "address": 2147895360,
+    "size": 984
+  },
+  "RenderWeaponPowerUp__4COSDUc": {
+    "address": 2147897644,
+    "size": 1020
+  },
+  "AnticipateHit__11CPlayerAnimf": {
+    "address": 2147701400,
+    "size": 232
+  },
+  "DecharOnCorrectFrame__11CPlayerAnim": {
+    "address": 2147701632,
+    "size": 256
+  },
+  "IsThrowAnimReadyToReleaseObject__11CPlayerAnim": {
+    "address": 2147707236,
+    "size": 160
+  },
+  "IsCurrentAttackKicking__11CPlayerAnim": {
+    "address": 2147707396,
+    "size": 32
+  },
+  "SetCurrentAttackType__11CPlayerAnim": {
+    "address": 2147707428,
+    "size": 292
+  },
+  "UpdateRotateToFaceOtherPlayer__11CPlayerAnim": {
+    "address": 2147711988,
+    "size": 236
+  },
+  "SpinByAngle__11CPlayerAnimf": {
+    "address": 2147712224,
+    "size": 96
+  },
+  "StartRotationToFaceOtherPlayer__11CPlayerAnimf": {
+    "address": 2147712320,
+    "size": 56
+  },
+  "StartRotationToFacePosition__11CPlayerAnimP5Vec3Ff": {
+    "address": 2147712376,
+    "size": 148
+  },
+  "StartRotationToFaceAngle__11CPlayerAnimf": {
+    "address": 2147712524,
+    "size": 16
+  },
+  "IsOtherPlayerGrabable__11CPlayerAnim": {
+    "address": 2147727356,
+    "size": 204
+  },
+  "IsPlayerInvulnerable__11CPlayerAnimb": {
+    "address": 2147729580,
+    "size": 188
+  },
+  "TurnOnOffSkeletonGeometry__11CPlayerAnimb": {
+    "address": 2147729768,
+    "size": 64
+  },
+  "StopAudioDueToAnimation__11CPlayerAnim": {
+    "address": 2147729832,
+    "size": 104
+  },
+  "StartRobotcatIdleSound__11CPlayerAnim": {
+    "address": 2147729936,
+    "size": 140
+  },
+  "StopRobotcatIdleSound__11CPlayerAnim": {
+    "address": 2147730076,
+    "size": 88
+  },
+  "func_8003C2F4": {
+    "address": 2147730164,
+    "size": 112
+  },
+  "func_8003C364": {
+    "address": 2147730276,
+    "size": 80
+  },
+  "func_8003C3B4": {
+    "address": 2147730356,
+    "size": 44
+  },
+  "Initialise__14CPlyrCollisionP15PLYR_BASIC_INFO": {
+    "address": 2147730400,
+    "size": 128
+  },
+  "func_8003C460": {
+    "address": 2147730528,
+    "size": 48
+  },
+  "Initialise__10CPlayerHatUcUc": {
+    "address": 2147734212,
+    "size": 240
+  },
+  "Reset__10CPlayerHat": {
+    "address": 2147734452,
+    "size": 92
+  },
+  "KnockOff__10CPlayerHat": {
+    "address": 2147734544,
+    "size": 252
+  },
+  "Reset__12CPlayerLightUc": {
+    "address": 2147738468,
+    "size": 228
+  },
+  "StartDirectionalEffectLight__12CPlayerLightP5Vec3FT1": {
+    "address": 2147739756,
+    "size": 104
+  },
+  "StopDirectionalEffectLight__12CPlayerLight": {
+    "address": 2147739860,
+    "size": 12
+  },
+  "ModifyAmbientLight__12CPlayerLightP5Vec3FUc": {
+    "address": 2147739872,
+    "size": 416
+  },
+  "IsPlayerInRangeForGrab__11CPlayerAnim": {
+    "address": 2147716592,
+    "size": 204
+  },
+  "func_800368C0": {
+    "address": 2147707072,
+    "size": 164
+  },
+  "CheckFootfalls__11CPlayerAnim": {
+    "address": 2147728796,
+    "size": 296
+  },
+  "Reset__11CFacialAnimP23CHARACTER_FUNCTION_DATAPUcUc": {
+    "address": 2147731800,
+    "size": 108
+  },
+  "SetBlendFactorsForDesiredExpression__11CFacialAnim": {
+    "address": 2147731908,
+    "size": 76
+  },
+  "NewExpression__11CFacialAnimUc": {
+    "address": 2147731984,
+    "size": 84
+  },
+  "func_8003CF44": {
+    "address": 2147733316,
+    "size": 180
+  },
+  "Process__10CPlayerHat": {
+    "address": 2147734796,
+    "size": 492
+  },
+  "PLYR_AddInCollisionInputs__FUlUi": {
+    "address": 2147736508,
+    "size": 56
+  },
+  "func_8003E1B0": {
+    "address": 2147738032,
+    "size": 392
+  },
+  "func_8003E338": {
+    "address": 2147738424,
+    "size": 44
+  },
+  "func_8003EA80": {
+    "address": 2147740288,
+    "size": 68
+  },
+  "LoadCharacterFromMemory__FP24CHARACTERSET_INFORMATIONPv": {
+    "address": 2147740356,
+    "size": 56
+  },
+  "PLYR_Loading_ReadCharacterSetFromFile__FPcP24CHARACTERSET_INFORMATION": {
+    "address": 2147740412,
+    "size": 64
+  },
+  "func_800449D8": {
+    "address": 2147764696,
+    "size": 80
+  },
+  "func_80044A28": {
+    "address": 2147764776,
+    "size": 44
+  },
+  "Initialise__13CPlayerObjectUc": {
+    "address": 2147764820,
+    "size": 296
+  },
+  "PickupHeadswap__13CPlayerObjectUc": {
+    "address": 2147766056,
+    "size": 148
+  },
+  "SetCarriedTranslation__13CPlayerObjectP5Vec3F": {
+    "address": 2147766628,
+    "size": 28
+  },
+  "func_8004577C": {
+    "address": 2147768188,
+    "size": 40
+  },
+  "IsCarriedObjWeapon__13CPlayerObject": {
+    "address": 2147768228,
+    "size": 44
+  },
+  "IsCarriedObjOtherPlayer__13CPlayerObject": {
+    "address": 2147768272,
+    "size": 60
+  },
+  "PickupOtherPlayer__13CPlayerObject": {
+    "address": 2147768332,
+    "size": 276
+  },
+  "func_800466A0": {
+    "address": 2147772064,
+    "size": 76
+  },
+  "StopShocks__12CPlayerShock": {
+    "address": 2147772140,
+    "size": 124
+  },
+  "Start__12CPlayerShockUc": {
+    "address": 2147772264,
+    "size": 68
+  },
+  "SHK_DisableAll__Fv": {
+    "address": 2147773252,
+    "size": 48
+  },
+  "ScoreBerserkPoints__12CPlayerStatsf": {
+    "address": 2147774404,
+    "size": 212
+  },
+  "func_80047098": {
+    "address": 2147774616,
+    "size": 196
+  },
+  "func_8004715C": {
+    "address": 2147774812,
+    "size": 52
+  },
+  "TagRechargeHealth__12CPlayerStats": {
+    "address": 2147774864,
+    "size": 104
+  },
+  "func_80047E10": {
+    "address": 2147778064,
+    "size": 28
+  },
+  "func_8004664C": {
+    "address": 2147771980,
+    "size": 84
+  },
+  "func_80046984": {
+    "address": 2147772804,
+    "size": 272
+  },
+  "func_80046A94": {
+    "address": 2147773076,
+    "size": 176
+  },
+  "SHK_Pause__Fv": {
+    "address": 2147773300,
+    "size": 184
+  },
+  "SHK_Unpause__Fv": {
+    "address": 2147773484,
+    "size": 208
+  },
+  "func_80046CFC": {
+    "address": 2147773692,
+    "size": 60
+  },
+  "EndBerserk__12CPlayerStats": {
+    "address": 2147773752,
+    "size": 312
+  },
+  "StartBerserk__12CPlayerStats": {
+    "address": 2147774064,
+    "size": 340
+  },
+  "ModifyDamageAmountByCharacterStrength__12CPlayerStatsUs": {
+    "address": 2147775596,
+    "size": 144
+  },
+  "func_800474FC": {
+    "address": 2147775740,
+    "size": 148
+  },
+  "func_80047C9C": {
+    "address": 2147777692,
+    "size": 76
+  },
+  "func_80047E2C": {
+    "address": 2147778092,
+    "size": 124
+  },
+  "func_80048218": {
+    "address": 2147779096,
+    "size": 144
+  },
+  "func_800482A8": {
+    "address": 2147779240,
+    "size": 112
+  },
+  "func_80048D3C": {
+    "address": 2147781948,
+    "size": 108
+  },
+  "func_80048DA8": {
+    "address": 2147782056,
+    "size": 132
+  },
+  "Initialise__8CTexSwapP24CHARACTERSET_INFORMATIONUcUc": {
+    "address": 2147782188,
+    "size": 396
+  },
+  "SetupPancakeTextures__8CTexSwapP24CHARACTERSET_INFORMATION": {
+    "address": 2147782584,
+    "size": 228
+  },
+  "func_8004909C": {
+    "address": 2147782812,
+    "size": 76
+  },
+  "SwapToCharredTextures__8CTexSwap": {
+    "address": 2147782888,
+    "size": 160
+  },
+  "SwapToAltTextures__8CTexSwap": {
+    "address": 2147783048,
+    "size": 144
+  },
+  "SwapToAltPancakeTextures__8CTexSwap": {
+    "address": 2147783192,
+    "size": 160
+  },
+  "UndoCharredTextures__8CTexSwap": {
+    "address": 2147783352,
+    "size": 144
+  },
+  "UndoAltTextures__8CTexSwap": {
+    "address": 2147783496,
+    "size": 112
+  },
+  "Inititalise__12CCharacterAIP15PLYR_BASIC_INFOUcUc": {
+    "address": 2147783608,
+    "size": 112
+  },
+  "func_80049E34": {
+    "address": 2147786292,
+    "size": 212
+  },
+  "PowerupInput__12CPlayerStats": {
+    "address": 2147777768,
+    "size": 296
+  },
+  "func_80047EA8": {
+    "address": 2147778216,
+    "size": 440
+  },
+  "func_80048060": {
+    "address": 2147778656,
+    "size": 440
+  },
+  "Initialise__8CPancakeP15PLYR_BASIC_INFO": {
+    "address": 2147770416,
+    "size": 356
+  },
+  "StartPancake__8CPancake": {
+    "address": 2147770772,
+    "size": 264
+  },
+  "PreRenderProcess__8CPancake": {
+    "address": 2147771832,
+    "size": 148
+  },
+  "func_8003CE3C": {
+    "address": 2147733052,
+    "size": 264
+  },
+  "PLYR_CheckStickWaggle__FP7CPlayerP12STICK_WAGGLEUc": {
+    "address": 2147736564,
+    "size": 240
+  },
+  "PLYR_CheckRightStickInput__FUcUcUc": {
+    "address": 2147737640,
+    "size": 392
+  },
+  "PLYR_InputGetInputs__FUcUcUc": {
+    "address": 2147736060,
+    "size": 448
+  },
+  "UnFreezePlayer__11CPlayerAnim": {
+    "address": 2147728352,
+    "size": 444
+  },
+  "KnockedOverByForce__11CPlayerAnimP5Vec3FffbN24": {
+    "address": 2147729092,
+    "size": 488
+  },
+  "DropCarried__13CPlayerObjectb": {
+    "address": 2147765116,
+    "size": 640
+  },
+  "func_80048758": {
+    "address": 2147780440,
+    "size": 332
+  },
+  "func_80048BF0": {
+    "address": 2147781616,
+    "size": 332
+  },
+  "func_8004A0F4": {
+    "address": 2147786996,
+    "size": 192
+  },
+  "func_8004A414": {
+    "address": 2147787796,
+    "size": 272
+  },
+  "Reset__12CCharacterAI": {
+    "address": 2147783720,
+    "size": 720
+  },
+  "func_80049F08": {
+    "address": 2147786504,
+    "size": 492
+  },
+  "func_8004A1B4": {
+    "address": 2147787188,
+    "size": 608
+  },
+  "Update__12CPlayerShock": {
+    "address": 2147772332,
+    "size": 472
+  },
+  "Update__12CPlayerStatsUl": {
+    "address": 2147774968,
+    "size": 628
+  },
+  "ActivateAllObjects__12CEnvironment": {
+    "address": 2147677772,
+    "size": 12
+  },
+  "RenderHazards__8CHazards": {
+    "address": 2147676980,
+    "size": 4
+  },
+  "SwitchDeadFlamerOn__8CHazardsUc": {
+    "address": 2147674880,
+    "size": 32
+  },
+  "DeactivateFlamer__8CHazardsUc": {
+    "address": 2147674912,
+    "size": 32
+  },
+  "ActivateFlamer__8CHazardsUc": {
+    "address": 2147674944,
+    "size": 32
+  },
+  "func_8002EBCC": {
+    "address": 2147675084,
+    "size": 40
+  },
+  "func_8002EB60": {
+    "address": 2147674976,
+    "size": 108
+  },
+  "KillAllLevelFlamers__8CHazards": {
+    "address": 2147674476,
+    "size": 108
+  },
+  "func_8002E490": {
+    "address": 2147673232,
+    "size": 40
+  },
+  "func_8002F3EC": {
+    "address": 2147677164,
+    "size": 72
+  },
+  "func_8002F434": {
+    "address": 2147677236,
+    "size": 44
+  },
+  "InformGeneratorsOfObjDestruction__12CEnvironmentUc": {
+    "address": 2147669580,
+    "size": 160
+  },
+  "func_8002D1F4": {
+    "address": 2147668468,
+    "size": 184
+  },
+  "func_8002D2AC": {
+    "address": 2147668652,
+    "size": 176
+  },
+  "func_8004A524": {
+    "address": 2147788068,
+    "size": 160
+  },
+  "func_8004A5C4": {
+    "address": 2147788228,
+    "size": 160
+  },
+  "func_8004A664": {
+    "address": 2147788388,
+    "size": 176
+  },
+  "func_8004A714": {
+    "address": 2147788564,
+    "size": 172
+  },
+  "func_8004AA84": {
+    "address": 2147789444,
+    "size": 148
+  },
+  "func_8004DB2C": {
+    "address": 2147801900,
+    "size": 28
+  },
+  "func_8004DF58": {
+    "address": 2147802968,
+    "size": 44
+  },
+  "func_8004DF84": {
+    "address": 2147803012,
+    "size": 44
+  },
+  "func_8004DFB0": {
+    "address": 2147803056,
+    "size": 28
+  },
+  "SetInternalVariables__4Csfx": {
+    "address": 2147833412,
+    "size": 168
+  },
+  "func_80055614": {
+    "address": 2147833364,
+    "size": 48
+  },
+  "Render__11CPlayerAnim": {
+    "address": 2147727136,
+    "size": 220
+  },
+  "func_8004DB48": {
+    "address": 2147801928,
+    "size": 124
+  },
+  "func_8004AE64": {
+    "address": 2147790436,
+    "size": 328
+  },
+  "func_8004A928": {
+    "address": 2147789096,
+    "size": 348
+  },
+  "func_8004A7C0": {
+    "address": 2147788736,
+    "size": 360
+  },
+  "PickupNearest__13CPlayerObject": {
+    "address": 2147765756,
+    "size": 300
+  },
+  "ThrowCarried__13CPlayerObjectP5Vec3Ff": {
+    "address": 2147766204,
+    "size": 424
+  },
+  "RenderObjectsDebugShit__12CEnvironment": {
+    "address": 2147696808,
+    "size": 4
+  },
+  "UseHeldWeapon__12CEnvironmentUc": {
+    "address": 2147686288,
+    "size": 8
+  },
+  "HeadswapObject__12CEnvironmentUcUc": {
+    "address": 2147686032,
+    "size": 28
+  },
+  "func_8005EFF0": {
+    "address": 2147872752,
+    "size": 28
+  },
+  "CreateElectrocutedEffect__4CsfxUc": {
+    "address": 2147837264,
+    "size": 32
+  },
+  "func_8002FC54": {
+    "address": 2147679316,
+    "size": 32
+  },
+  "func_80030354": {
+    "address": 2147681108,
+    "size": 44
+  },
+  "func_8005FA00": {
+    "address": 2147875328,
+    "size": 52
+  },
+  "DectivateAllObjects__12CEnvironment": {
+    "address": 2147677784,
+    "size": 60
+  },
+  "ENV_ResetSurfaces__Fv": {
+    "address": 2147696812,
+    "size": 68
+  },
+  "func_80030530": {
+    "address": 2147681584,
+    "size": 72
+  },
+  "Reset__4Csfx": {
+    "address": 2147835696,
+    "size": 96
+  },
+  "func_8002E8EC": {
+    "address": 2147674348,
+    "size": 128
+  },
+  "CreateMystery__12CEnvironmentP5Vec3F": {
+    "address": 2147672756,
+    "size": 132
+  },
+  "CreateLaidMine__12CEnvironmentP5Vec3FN21": {
+    "address": 2147672888,
+    "size": 160
+  },
+  "CreateCostumeToken__12CEnvironmentP5Vec3FT1": {
+    "address": 2147673048,
+    "size": 184
+  },
+  "func_8007BC70": {
+    "address": 2147990640,
+    "size": 8
+  },
+  "func_80079E40": {
+    "address": 2147982912,
+    "size": 12
+  },
+  "func_8007BCC4": {
+    "address": 2147990724,
+    "size": 32
+  },
+  "StopMusic__6CAudio": {
+    "address": 2147987584,
+    "size": 36
+  },
+  "IsEventActive__6CAudioPv": {
+    "address": 2147989900,
+    "size": 36
+  },
+  "func_8007B9B0": {
+    "address": 2147989936,
+    "size": 36
+  },
+  "StopEvent__6CAudioPv": {
+    "address": 2147989972,
+    "size": 36
+  },
+  "StartMusic__6CAudio": {
+    "address": 2147987540,
+    "size": 44
+  },
+  "StopFeLevelSound__6CAudio": {
+    "address": 2147986336,
+    "size": 48
+  },
+  "StartGenericSound__6CAudioi": {
+    "address": 2147989572,
+    "size": 52
+  },
+  "StartCommentarySound__6CAudioi": {
+    "address": 2147989624,
+    "size": 52
+  },
+  "func_8007B9F8": {
+    "address": 2147990008,
+    "size": 56
+  },
+  "Pause__6CAudio": {
+    "address": 2147986384,
+    "size": 64
+  },
+  "Unpause__6CAudio": {
+    "address": 2147986448,
+    "size": 64
+  },
+  "func_8007BB74": {
+    "address": 2147990388,
+    "size": 68
+  },
+  "func_8007BC78": {
+    "address": 2147990648,
+    "size": 76
+  },
+  "func_80060864": {
+    "address": 2147879012,
+    "size": 24
+  },
+  "func_80060324": {
+    "address": 2147877668,
+    "size": 32
+  },
+  "func_80079644": {
+    "address": 2147980868,
+    "size": 48
+  },
+  "StopBouncingText__4COSDb": {
+    "address": 2147875960,
+    "size": 68
+  },
+  "func_8007AE9C": {
+    "address": 2147987100,
+    "size": 68
+  },
+  "HowManyAvailableObjects__12CEnvironmentUc": {
+    "address": 2147688140,
+    "size": 76
+  },
+  "GetBankForCharacter__6CAudioUc": {
+    "address": 2147985932,
+    "size": 76
+  },
+  "StartSting__6CAudioUc": {
+    "address": 2147986856,
+    "size": 80
+  },
+  "StartLevelSound__6CAudioi": {
+    "address": 2147989492,
+    "size": 80
+  },
+  "func_8007AA58": {
+    "address": 2147986008,
+    "size": 84
+  },
+  "PushObject__12CEnvironmentUcUcP5Vec3F": {
+    "address": 2147686060,
+    "size": 92
+  },
+  "func_8007A9B0": {
+    "address": 2147985840,
+    "size": 92
+  },
+  "AUD_GenerateEventFromList": {
+    "address": 2147989396,
+    "size": 96
+  },
+  "StartSoundFromBank__6CAudioiUc": {
+    "address": 2147989676,
+    "size": 96
+  },
+  "func_8007BB14": {
+    "address": 2147990292,
+    "size": 96
+  },
+  "DeactivateObject__12CEnvironmentUc": {
+    "address": 2147683840,
+    "size": 100
+  },
+  "func_8005F33C": {
+    "address": 2147873596,
+    "size": 100
+  },
+  "StartFeSound__6CAudioi": {
+    "address": 2147986092,
+    "size": 104
+  },
+  "CheckAndStopBerserkCommentary__4COSD": {
+    "address": 2147878900,
+    "size": 112
+  },
+  "func_8007BAA4": {
+    "address": 2147990180,
+    "size": 112
+  },
+  "func_8007BA30": {
+    "address": 2147990064,
+    "size": 116
+  },
+  "func_800302D4": {
+    "address": 2147680980,
+    "size": 128
+  },
+  "func_8007A82C": {
+    "address": 2147985452,
+    "size": 128
+  },
+  "func_8007A8AC": {
+    "address": 2147985580,
+    "size": 128
+  },
+  "StartGeneralCharacterSound__6CAudioiUc": {
+    "address": 2147989772,
+    "size": 128
+  },
+  "func_8007BCE4": {
+    "address": 2147990756,
+    "size": 128
+  },
+  "func_8007A92C": {
+    "address": 2147985708,
+    "size": 132
+  },
+  "SetHeldObjectMatrix__12CEnvironmentUcP10PSR_MATRIX": {
+    "address": 2147686152,
+    "size": 136
+  },
+  "DropObject__12CEnvironmentUcP5Vec3F": {
+    "address": 2147688004,
+    "size": 136
+  },
+  "InitLightingEnvironment__12CEnvironmentUc": {
+    "address": 2147677280,
+    "size": 140
+  },
+  "func_8007AB14": {
+    "address": 2147986196,
+    "size": 140
+  },
+  "func_80063548": {
+    "address": 2147890504,
+    "size": 148
+  },
+  "SetMasterVolumes__6CAudioff": {
+    "address": 2147986700,
+    "size": 156
+  },
+  "IsObjectABomb__12CEnvironmentP6OBJECT": {
+    "address": 2147688216,
+    "size": 164
+  },
+  "FeLoad__6CAudio": {
+    "address": 2147986936,
+    "size": 164
+  },
+  "func_80056300": {
+    "address": 2147836672,
+    "size": 176
+  },
+  "MakeFootFallEffect__4CsfxUcUcb": {
+    "address": 2147835792,
+    "size": 880
+  },
+  "func_8002F338": {
+    "address": 2147676984,
+    "size": 180
+  },
+  "RenderGenericOSD__4COSD": {
+    "address": 2147899544,
+    "size": 184
+  },
+  "func_8007BBB8": {
+    "address": 2147990456,
+    "size": 184
+  },
+  "func_8007AC50": {
+    "address": 2147986512,
+    "size": 188
+  },
+  "func_8006087C": {
+    "address": 2147879036,
+    "size": 192
+  },
+  "LayMine__12CEnvironmentUcP5Vec3FT2f": {
+    "address": 2147687264,
+    "size": 200
+  },
+  "func_8007A30C": {
+    "address": 2147984140,
+    "size": 204
+  },
+  "GetFadeLevel__4COSDP5Vec3FN21": {
+    "address": 2147878672,
+    "size": 228
+  },
+  "CreateRobotCatFireball__12CEnvironmentUcP5Vec3FT2Uc": {
+    "address": 2147686728,
+    "size": 268
+  },
+  "DestroyClosestMines__12CEnvironmentUcP5Vec3Ff": {
+    "address": 2147686996,
+    "size": 268
+  },
+  "SetUpHeadImages__4COSDUcUcUc": {
+    "address": 2147875380,
+    "size": 272
+  },
+  "func_80056570": {
+    "address": 2147837296,
+    "size": 280
+  },
+  "UpdateFlamerPosition__8CHazardsUcP5Vec3FT2": {
+    "address": 2147674584,
+    "size": 296
+  },
+  "IsRespawnPointFree__12CEnvironmentP5Vec3F": {
+    "address": 2147669280,
+    "size": 300
+  },
+  "PickupObject__12CEnvironmentUcUc": {
+    "address": 2147685728,
+    "size": 304
+  },
+  "StartBouncingText__4COSDPcT1ffbT5": {
+    "address": 2147875652,
+    "size": 308
+  },
+  "func_8005F3A0": {
+    "address": 2147873696,
+    "size": 312
+  },
+  "func_8006255C": {
+    "address": 2147886428,
+    "size": 336
+  },
+  "RenderPauseMenu__4COSD": {
+    "address": 2147886764,
+    "size": 336
+  },
+  "func_8006573C": {
+    "address": 2147899196,
+    "size": 348
+  },
+  "ENV_HandleEvents__FUiUiUi": {
+    "address": 2147677420,
+    "size": 352
+  },
+  "LoadAndInitMusic__6CAudiob": {
+    "address": 2147987168,
+    "size": 372
+  },
+  "func_8005EE68": {
+    "address": 2147872360,
+    "size": 392
+  },
+  "func_800563B0": {
+    "address": 2147836848,
+    "size": 416
+  },
+  "func_800623BC": {
+    "address": 2147886012,
+    "size": 416
+  },
+  "ProcessMysteryGeneration__12CEnvironment": {
+    "address": 2147671304,
+    "size": 424
+  },
+  "RenderTeamOSD__4COSDUcUc": {
+    "address": 2147890652,
+    "size": 424
+  },
+  "LoadObjectRenderInfo__12CEnvironmentUcPUcUc": {
+    "address": 2147681152,
+    "size": 432
+  },
+  "TIME_GetElapsedGameTime__Fv": {
+    "address": 2147655664,
+    "size": 12
+  },
+  "ResetRoundTickCounter": {
+    "address": 2147655384,
+    "size": 16
+  },
+  "TIME_ResetAll__Fv": {
+    "address": 2147655400,
+    "size": 32
+  },
+  "func_80029EAC": {
+    "address": 2147655340,
+    "size": 44
+  },
+  "SAVE_GetUnlockedCharacter__FUc": {
+    "address": 2147653572,
+    "size": 24
+  },
+  "APP_ResetTempMemHeap__Fv": {
+    "address": 2147546292,
+    "size": 20
+  },
+  "TestIncidentalAICollision__10CKitchenSEP10COL_SPHEREP5Vec3F": {
+    "address": 2147941000,
+    "size": 8
+  },
+  "func_80079634": {
+    "address": 2147980852,
+    "size": 8
+  },
+  "func_8007963C": {
+    "address": 2147980860,
+    "size": 8
+  },
+  "setGDS__9C2DSpriteP7PSR_GDS": {
+    "address": 2147549624,
+    "size": 8
+  },
+  "func_800101C0": {
+    "address": 2147549632,
+    "size": 8
+  },
+  "func_800101C8": {
+    "address": 2147549640,
+    "size": 8
+  },
+  "func_8001083C": {
+    "address": 2147551292,
+    "size": 8
+  },
+  "func_80010844": {
+    "address": 2147551300,
+    "size": 8
+  },
+  "func_8001084C": {
+    "address": 2147551308,
+    "size": 8
+  },
+  "func_80010854": {
+    "address": 2147551316,
+    "size": 8
+  },
+  "func_800091C8": {
+    "address": 2147520968,
+    "size": 4
+  },
+  "func_8000D23C": {
+    "address": 2147537468,
+    "size": 4
+  },
+  "func_8000D240": {
+    "address": 2147537472,
+    "size": 4
+  },
+  "func_8000D244": {
+    "address": 2147537476,
+    "size": 4
+  },
+  "func_8000F504": {
+    "address": 2147546372,
+    "size": 4
+  },
+  "func_8000FC40": {
+    "address": 2147548224,
+    "size": 4
+  },
+  "InitialiseMPEG__9CFrontEnd": {
+    "address": 2147566912,
+    "size": 4
+  },
+  "func_80009F98": {
+    "address": 2147524504,
+    "size": 8
+  },
+  "func_8000A468": {
+    "address": 2147525736,
+    "size": 8
+  },
+  "func_8000F518": {
+    "address": 2147546392,
+    "size": 8
+  },
+  "func_80012AC0": {
+    "address": 2147560128,
+    "size": 8
+  },
+  "func_80012AC8": {
+    "address": 2147560136,
+    "size": 8
+  },
+  "func_80012B50": {
+    "address": 2147560272,
+    "size": 8
+  },
+  "func_8001598C": {
+    "address": 2147572108,
+    "size": 8
+  },
+  "func_80015994": {
+    "address": 2147572116,
+    "size": 8
+  },
+  "func_8002C028": {
+    "address": 2147663912,
+    "size": 8
+  },
+  "func_800C71D8": {
+    "address": 2148299224,
+    "size": 4
+  },
+  "func_800C71E4": {
+    "address": 2148299236,
+    "size": 4
+  },
+  "func_800C7270": {
+    "address": 2148299376,
+    "size": 4
+  },
+  "sceSifLoadModule": {
+    "address": 2148299228,
+    "size": 8
+  },
+  "func_800C71E8": {
+    "address": 2148299240,
+    "size": 8
+  },
+  "func_800087C8": {
+    "address": 2147518408,
+    "size": 12
+  },
+  "func_80009FA0": {
+    "address": 2147524512,
+    "size": 12
+  },
+  "func_8000FC34": {
+    "address": 2147548212,
+    "size": 12
+  },
+  "func_800103C8": {
+    "address": 2147550152,
+    "size": 12
+  },
+  "func_800123A8": {
+    "address": 2147558312,
+    "size": 12
+  },
+  "func_8002BD94": {
+    "address": 2147663252,
+    "size": 12
+  },
+  "func_800091B8": {
+    "address": 2147520952,
+    "size": 16
+  },
+  "func_8000F508": {
+    "address": 2147546376,
+    "size": 16
+  },
+  "func_80009F80": {
+    "address": 2147524480,
+    "size": 24
+  },
+  "func_8000A470": {
+    "address": 2147525744,
+    "size": 24
+  },
+  "APP_AreWeInGameMode__Fv": {
+    "address": 2147534564,
+    "size": 24
+  },
+  "func_8009E36C": {
+    "address": 2148131692,
+    "size": 8
+  },
+  "func_800C7274": {
+    "address": 2148299380,
+    "size": 12
+  },
+  "func_800C7280": {
+    "address": 2148299392,
+    "size": 12
+  },
+  "func_800C728C": {
+    "address": 2148299404,
+    "size": 12
+  },
+  "func_800077D4": {
+    "address": 2147514324,
+    "size": 28
+  },
+  "func_8000781C": {
+    "address": 2147514396,
+    "size": 28
+  },
+  "func_80007838": {
+    "address": 2147514424,
+    "size": 28
+  },
+  "func_80007854": {
+    "address": 2147514452,
+    "size": 28
+  },
+  "func_80007870": {
+    "address": 2147514480,
+    "size": 28
+  },
+  "func_8000788C": {
+    "address": 2147514508,
+    "size": 28
+  },
+  "func_800078A8": {
+    "address": 2147514536,
+    "size": 28
+  },
+  "func_800078C4": {
+    "address": 2147514564,
+    "size": 28
+  },
+  "func_80009664": {
+    "address": 2147522148,
+    "size": 32
+  },
+  "func_8000C684": {
+    "address": 2147534468,
+    "size": 32
+  },
+  "func_8000916C": {
+    "address": 2147520876,
+    "size": 36
+  },
+  "func_800091CC": {
+    "address": 2147520972,
+    "size": 36
+  },
+  "func_8000898C": {
+    "address": 2147518860,
+    "size": 20
+  },
+  "func_80010E74": {
+    "address": 2147552884,
+    "size": 20
+  },
+  "func_800087B0": {
+    "address": 2147518384,
+    "size": 24
+  },
+  "func_80010E5C": {
+    "address": 2147552860,
+    "size": 24
+  },
+  "func_80009D30": {
+    "address": 2147523888,
+    "size": 36
+  },
+  "func_8000FC44": {
+    "address": 2147548228,
+    "size": 36
+  },
+  "func_80010660": {
+    "address": 2147550816,
+    "size": 36
+  },
+  "GetSpecialAIInfo__10CKitchenSEP21AI_AVOIDANCE_INSTANCEPUc": {
+    "address": 2147940964,
+    "size": 36
+  },
+  "sceGsSyncV": {
+    "address": 2148299248,
+    "size": 36
+  },
+  "func_80009190": {
+    "address": 2147520912,
+    "size": 40
+  },
+  "func_8000A074": {
+    "address": 2147524724,
+    "size": 40
+  },
+  "func_8000C620": {
+    "address": 2147534368,
+    "size": 40
+  },
+  "func_80010378": {
+    "address": 2147550072,
+    "size": 40
+  },
+  "func_800103A0": {
+    "address": 2147550112,
+    "size": 40
+  },
+  "func_8009FC98": {
+    "address": 2148138136,
+    "size": 40
+  },
+  "func_800C6FC8": {
+    "address": 2148298696,
+    "size": 40
+  },
+  "DBClose": {
+    "address": 2148188176,
+    "size": 4
+  },
+  "DBOpen": {
+    "address": 2148188180,
+    "size": 4
+  },
+  "func_800AE7A4": {
+    "address": 2148198308,
+    "size": 4
+  },
+  "func_800AECAC": {
+    "address": 2148199596,
+    "size": 4
+  },
+  "func_800AEE8C": {
+    "address": 2148200076,
+    "size": 4
+  },
+  "PSR_SetFieldBlendLevel": {
+    "address": 2148231840,
+    "size": 4
+  },
+  "PSR_SetBlackAsAlpha": {
+    "address": 2148231844,
+    "size": 4
+  },
+  "func_800B6D84": {
+    "address": 2148232580,
+    "size": 4
+  },
+  "PSR_SFX_SetDebugConsole": {
+    "address": 2148232584,
+    "size": 4
+  },
+  "func_800B6DB4": {
+    "address": 2148232628,
+    "size": 4
+  },
+  "func_800B6DC0": {
+    "address": 2148232640,
+    "size": 4
+  },
+  "func_800B6DC4": {
+    "address": 2148232644,
+    "size": 4
+  },
+  "PSR_FlipBuffers": {
+    "address": 2148244760,
+    "size": 4
+  },
+  "func_800BBCCC": {
+    "address": 2148252876,
+    "size": 4
+  },
+  "func_800BBCE4": {
+    "address": 2148252900,
+    "size": 4
+  },
+  "func_800BF4C0": {
+    "address": 2148267200,
+    "size": 4
+  },
+  "func_800C0368": {
+    "address": 2148270952,
+    "size": 4
+  },
+  "func_800C10AC": {
+    "address": 2148274348,
+    "size": 4
+  },
+  "func_800C57BC": {
+    "address": 2148292540,
+    "size": 4
+  },
+  "func_800CB15C": {
+    "address": 2148315484,
+    "size": 4
+  },
+  "func_800CBDB0": {
+    "address": 2148318640,
+    "size": 4
+  },
+  "func_800CCA60": {
+    "address": 2148321888,
+    "size": 4
+  },
+  "func_800CDC58": {
+    "address": 2148326488,
+    "size": 4
+  },
+  "func_8008005C": {
+    "address": 2148008028,
+    "size": 8
+  },
+  "func_800AF424": {
+    "address": 2148201508,
+    "size": 8
+  },
+  "func_800B6A90": {
+    "address": 2148231824,
+    "size": 8
+  },
+  "func_800B6A98": {
+    "address": 2148231832,
+    "size": 8
+  },
+  "func_800B6DAC": {
+    "address": 2148232620,
+    "size": 8
+  },
+  "func_800B6DB8": {
+    "address": 2148232632,
+    "size": 8
+  },
+  "func_800D01DC": {
+    "address": 2148336092,
+    "size": 20
+  },
+  "func_800D01F0": {
+    "address": 2148336112,
+    "size": 20
+  },
+  "func_800B27B0": {
+    "address": 2148214704,
+    "size": 32
+  },
+  "func_80088414": {
+    "address": 2148041748,
+    "size": 8
+  },
+  "func_8008841C": {
+    "address": 2148041756,
+    "size": 8
+  },
+  "func_80088424": {
+    "address": 2148041764,
+    "size": 8
+  },
+  "func_8008842C": {
+    "address": 2148041772,
+    "size": 8
+  },
+  "func_80088434": {
+    "address": 2148041780,
+    "size": 8
+  },
+  "func_8008843C": {
+    "address": 2148041788,
+    "size": 8
+  },
+  "PPCMfmsr": {
+    "address": 2148041664,
+    "size": 8
+  },
+  "PPCMfhid0": {
+    "address": 2148041680,
+    "size": 8
+  },
+  "PPCMthid0": {
+    "address": 2148041688,
+    "size": 8
+  },
+  "PPCMfl2cr": {
+    "address": 2148041696,
+    "size": 8
+  },
+  "PPCMtdec": {
+    "address": 2148041712,
+    "size": 8
+  },
+  "PPCMfhid2": {
+    "address": 2148041868,
+    "size": 8
+  },
+  "PPCMthid2": {
+    "address": 2148041876,
+    "size": 8
+  },
+  "PPCMtwpar": {
+    "address": 2148041884,
+    "size": 8
+  },
+  "PPCSetFpNonIEEEMode": {
+    "address": 2148041932,
+    "size": 8
+  },
+  "func_800C7868": {
+    "address": 2148300904,
+    "size": 32
+  },
+  "func_800814C8": {
+    "address": 2148013256,
+    "size": 36
+  },
+  "func_8007C24C": {
+    "address": 2147992140,
+    "size": 40
+  },
+  "musunk_FUN_8007c2f0": {
+    "address": 2147992304,
+    "size": 36
+  },
+  "func_800C5A54": {
+    "address": 2148293204,
+    "size": 36
+  },
+  "func_800BB340": {
+    "address": 2148250432,
+    "size": 32
+  },
+  "func_800BCF9C": {
+    "address": 2148257692,
+    "size": 32
+  },
+  "func_800BF40C": {
+    "address": 2148267020,
+    "size": 32
+  },
+  "func_800BF42C": {
+    "address": 2148267052,
+    "size": 32
+  },
+  "func_800BF44C": {
+    "address": 2148267084,
+    "size": 32
+  },
+  "func_800C10B0": {
+    "address": 2148274352,
+    "size": 32
+  },
+  "func_800B5CF8": {
+    "address": 2148228344,
+    "size": 32
+  },
+  "func_800B5D18": {
+    "address": 2148228376,
+    "size": 32
+  },
+  "func_800B5D38": {
+    "address": 2148228408,
+    "size": 32
+  },
+  "OSGetTick": {
+    "address": 2148067424,
+    "size": 8
+  },
+  "APP_Malloc__FUiUiUi": {
+    "address": 2147546040,
+    "size": 36
+  },
+  "func_800AE1A4": {
+    "address": 2148196772,
+    "size": 40
+  },
+  "func_8007C9BC": {
+    "address": 2147994044,
+    "size": 20
+  },
+  "func_8007C9D0": {
+    "address": 2147994064,
+    "size": 20
+  },
+  "func_800C5A78": {
+    "address": 2148293240,
+    "size": 20
+  },
+  "func_800D01B4": {
+    "address": 2148336052,
+    "size": 20
+  },
+  "func_800D01C8": {
+    "address": 2148336072,
+    "size": 20
+  },
+  "func_800D04EC": {
+    "address": 2148336876,
+    "size": 16
+  },
+  "OSInitThreadQueue": {
+    "address": 2148061160,
+    "size": 16
+  },
+  "ICFlashInvalidate": {
+    "address": 2148048396,
+    "size": 16
+  },
+  "DCEnable": {
+    "address": 2148048096,
+    "size": 20
+  },
+  "ICEnable": {
+    "address": 2148048412,
+    "size": 20
+  },
+  "func_800B8518": {
+    "address": 2148238616,
+    "size": 12
+  },
+  "OSSetCurrentHeap": {
+    "address": 2148047168,
+    "size": 16
+  },
+  "OSGetTime": {
+    "address": 2148067400,
+    "size": 24
+  },
+  "func_800BBCD0": {
+    "address": 2148252880,
+    "size": 20
+  },
+  "__OSGetDIConfig": {
+    "address": 2148044672,
+    "size": 20
+  },
+  "CHR_ReturnNumberOfFrames": {
+    "address": 2148201472,
+    "size": 36
+  },
+  "PPCMtmsr": {
+    "address": 2148041672,
+    "size": 8
+  },
+  "func_80085E08": {
+    "address": 2148032008,
+    "size": 12
+  },
+  "OSGetArenaHi": {
+    "address": 2148047404,
+    "size": 8
+  },
+  "OSGetArenaLo": {
+    "address": 2148047412,
+    "size": 8
+  },
+  "OSSetArenaHi": {
+    "address": 2148047420,
+    "size": 8
+  },
+  "OSSetArenaLo": {
+    "address": 2148047428,
+    "size": 8
+  },
+  "func_800CAA44": {
+    "address": 2148313668,
+    "size": 8
+  },
+  "func_800CBE48": {
+    "address": 2148318792,
+    "size": 8
+  },
+  "func_800CCFF0": {
+    "address": 2148323312,
+    "size": 8
+  },
+  "func_800CCFF8": {
+    "address": 2148323320,
+    "size": 8
+  },
+  "func_800CDC5C": {
+    "address": 2148326492,
+    "size": 8
+  },
+  "func_800CDC64": {
+    "address": 2148326500,
+    "size": 8
+  },
+  "func_800D0764": {
+    "address": 2148337508,
+    "size": 8
+  },
+  "func_800D076C": {
+    "address": 2148337516,
+    "size": 8
+  },
+  "func_800D0A90": {
+    "address": 2148338320,
+    "size": 8
+  },
+  "func_800CAA38": {
+    "address": 2148313656,
+    "size": 12
+  },
+  "OSGetCurrentContext": {
+    "address": 2148049908,
+    "size": 12
+  },
+  "OSGetCurrentThread": {
+    "address": 2148061176,
+    "size": 12
+  },
+  "func_800B3F1C": {
+    "address": 2148220700,
+    "size": 12
+  },
+  "func_800B3F28": {
+    "address": 2148220712,
+    "size": 12
+  },
+  "func_800B3F48": {
+    "address": 2148220744,
+    "size": 12
+  },
+  "func_800B4B5C": {
+    "address": 2148223836,
+    "size": 12
+  },
+  "func_800B4B68": {
+    "address": 2148223848,
+    "size": 12
+  },
+  "PSR_SetCurrentBackgroundTexture": {
+    "address": 2148226456,
+    "size": 12
+  },
+  "PSR_SetCurrentLightingEnv": {
+    "address": 2148228440,
+    "size": 12
+  },
+  "func_800B65EC": {
+    "address": 2148230636,
+    "size": 12
+  },
+  "func_800B6E08": {
+    "address": 2148232712,
+    "size": 12
+  },
+  "func_800B7F78": {
+    "address": 2148237176,
+    "size": 12
+  },
+  "func_800B82F8": {
+    "address": 2148238072,
+    "size": 12
+  },
+  "func_800B9DFC": {
+    "address": 2148244988,
+    "size": 12
+  },
+  "PSR_RegisterMalloc": {
+    "address": 2148245108,
+    "size": 12
+  },
+  "func_800B9F20": {
+    "address": 2148245280,
+    "size": 12
+  },
+  "PSR_SetShadowVolumeMode": {
+    "address": 2148245680,
+    "size": 12
+  },
+  "func_800CB980": {
+    "address": 2148317568,
+    "size": 12
+  },
+  "func_800CC814": {
+    "address": 2148321300,
+    "size": 12
+  },
+  "OSCreateAlarm": {
+    "address": 2148044824,
+    "size": 16
+  },
+  "func_800B5AF4": {
+    "address": 2148227828,
+    "size": 16
+  },
+  "func_800C78A8": {
+    "address": 2148300968,
+    "size": 16
+  },
+  "func_800CA694": {
+    "address": 2148312724,
+    "size": 16
+  },
+  "func_800B3F34": {
+    "address": 2148220724,
+    "size": 20
+  },
+  "func_800B82E4": {
+    "address": 2148238052,
+    "size": 20
+  },
+  "func_800C4C70": {
+    "address": 2148289648,
+    "size": 20
+  },
+  "func_800CB160": {
+    "address": 2148315488,
+    "size": 20
+  },
+  "func_800CA0C0": {
+    "address": 2148311232,
+    "size": 24
+  },
+  "func_800C2A4C": {
+    "address": 2148280908,
+    "size": 24
+  },
+  "__OSGetExceptionHandler": {
+    "address": 2148044324,
+    "size": 20
+  },
+  "__OSSetExceptionHandler": {
+    "address": 2148044296,
+    "size": 28
+  },
+  "__DBIsExceptionMarked": {
+    "address": 2148083856,
+    "size": 28
+  },
+  "__OSSyncSram": {
+    "address": 2148059772,
+    "size": 16
+  },
+  "SITransferCommands": {
+    "address": 2148080364,
+    "size": 16
+  },
+  "func_800CA2D4": {
+    "address": 2148311764,
+    "size": 16
+  },
+  "DSPCheckMailToDSP": {
+    "address": 2148338048,
+    "size": 16
+  },
+  "func_800D0990": {
+    "address": 2148338064,
+    "size": 16
+  },
+  "func_8007FACC": {
+    "address": 2148006604,
+    "size": 20
+  },
+  "__OSGetInterruptHandler": {
+    "address": 2148053192,
+    "size": 20
+  },
+  "SISetCommand": {
+    "address": 2148080344,
+    "size": 20
+  },
+  "DSPSendMailToDSP": {
+    "address": 2148338104,
+    "size": 20
+  },
+  "DSPReadMailFromDSP": {
+    "address": 2148338080,
+    "size": 24
+  },
+  "__OSSetInterruptHandler": {
+    "address": 2148053164,
+    "size": 28
+  },
+  "func_800B654C": {
+    "address": 2148230476,
+    "size": 28
+  },
+  "func_800C7CB4": {
+    "address": 2148302004,
+    "size": 28
+  },
+  "func_800CA2E4": {
+    "address": 2148311780,
+    "size": 28
+  },
+  "func_80090EA8": {
+    "address": 2148077224,
+    "size": 32
+  },
+  "func_800CA6F8": {
+    "address": 2148312824,
+    "size": 28
+  },
+  "func_800CA7A8": {
+    "address": 2148313000,
+    "size": 28
+  },
+  "func_800CA7C4": {
+    "address": 2148313028,
+    "size": 28
+  },
+  "func_800CA7E0": {
+    "address": 2148313056,
+    "size": 28
+  },
+  "func_800CEC8C": {
+    "address": 2148330636,
+    "size": 28
+  },
+  "func_80080D6C": {
+    "address": 2148011372,
+    "size": 32
+  },
+  "func_800C9C24": {
+    "address": 2148310052,
+    "size": 32
+  },
+  "func_800CA2B4": {
+    "address": 2148311732,
+    "size": 32
+  },
+  "func_800CA6D8": {
+    "address": 2148312792,
+    "size": 32
+  },
+  "func_800CA714": {
+    "address": 2148312852,
+    "size": 32
+  },
+  "func_800CA734": {
+    "address": 2148312884,
+    "size": 32
+  },
+  "func_800CA754": {
+    "address": 2148312916,
+    "size": 32
+  },
+  "func_800CEAE8": {
+    "address": 2148330216,
+    "size": 32
+  },
+  "rand": {
+    "address": 2148018092,
+    "size": 36
+  },
+  "PSR_SetRendererMaximum": {
+    "address": 2148245072,
+    "size": 36
+  },
+  "func_800CB138": {
+    "address": 2148315448,
+    "size": 36
+  },
+  "OSGetConsoleType": {
+    "address": 2148042236,
+    "size": 40
+  },
+  "func_8007FAB4": {
+    "address": 2148006580,
+    "size": 24
+  },
+  "func_800C01AC": {
+    "address": 2148270508,
+    "size": 36
+  },
+  "func_800C0D88": {
+    "address": 2148273544,
+    "size": 36
+  },
+  "PSR_SetShadowVolumeIntensity": {
+    "address": 2148245496,
+    "size": 40
+  },
+  "func_800BF4F8": {
+    "address": 2148267256,
+    "size": 40
+  },
+  "func_800C0EBC": {
+    "address": 2148273852,
+    "size": 40
+  },
+  "func_800C21AC": {
+    "address": 2148278700,
+    "size": 40
+  },
+  "func_800CEB08": {
+    "address": 2148330248,
+    "size": 40
+  },
+  "func_800CEB30": {
+    "address": 2148330288,
+    "size": 40
+  },
+  "func_800CEC64": {
+    "address": 2148330596,
+    "size": 40
+  },
+  "func_800077F0": {
+    "address": 2147514352,
+    "size": 44
+  },
+  "func_80008A4C": {
+    "address": 2147519052,
+    "size": 44
+  },
+  "UpdateGravityVector__12CEnvironmentP5Vec3F": {
+    "address": 2147664244,
+    "size": 44
+  },
+  "func_800CBD84": {
+    "address": 2148318596,
+    "size": 44
+  },
+  "OSClearContext": {
+    "address": 2148050272,
+    "size": 36
+  },
+  "DBInit": {
+    "address": 2148083728,
+    "size": 40
+  },
+  "func_800627FC": {
+    "address": 2147887100,
+    "size": 584
+  },
+  "func_800496F8": {
+    "address": 2147784440,
+    "size": 1852
+  },
+  "func_8004D7F4": {
+    "address": 2147801076,
+    "size": 824
+  },
+  "func_8004DBC4": {
+    "address": 2147802052,
+    "size": 916
+  },
+  "func_8004AB18": {
+    "address": 2147789592,
+    "size": 844
+  },
+  "Update__11CFacialAnimb": {
+    "address": 2147732068,
+    "size": 984
+  },
+  "PLYR_AddInForcedInputs__FUlfUc": {
+    "address": 2147736804,
+    "size": 836
+  },
+  "Process__8CPancakeP5Vec3FP10PSR_MATRIX": {
+    "address": 2147771036,
+    "size": 796
+  },
+  "FreezePlayer__11CPlayerAnimbN31": {
+    "address": 2147727560,
+    "size": 792
+  },
+  "PreRenderProcess__11CPlayerAnimb": {
+    "address": 2147726500,
+    "size": 636
+  },
+  "Reset__11CPlayerAnim": {
+    "address": 2147706460,
+    "size": 612
+  },
+  "Initialise__11CPlayerAnimP5Vec3FN21P15PLYR_BASIC_INFOUc": {
+    "address": 2147705824,
+    "size": 636
+  },
+  "Render__10CPlayerHatP10PSR_MATRIX": {
+    "address": 2147735288,
+    "size": 772
+  },
+  "func_8003CFF8": {
+    "address": 2147733496,
+    "size": 716
+  },
+  "ThrowOtherPlayer__13CPlayerObjectP5Vec3Ffb": {
+    "address": 2147768608,
+    "size": 824
+  },
+  "func_80045C58": {
+    "address": 2147769432,
+    "size": 984
+  },
+  "func_80008428": {
+    "address": 2147517480,
+    "size": 44
+  },
+  "func_80008808": {
+    "address": 2147518472,
+    "size": 44
+  },
+  "func_800089F4": {
+    "address": 2147518964,
+    "size": 44
+  },
+  "func_80008A20": {
+    "address": 2147519008,
+    "size": 44
+  },
+  "func_800087D4": {
+    "address": 2147518420,
+    "size": 52
+  },
+  "func_80008AB8": {
+    "address": 2147519160,
+    "size": 52
+  },
+  "lbl_8006E61C": {
+    "address": 2147935772,
+    "size": 52
+  },
+  "RemoveControlPoint__7CCameraUc": {
+    "address": 2147660668,
+    "size": 64
+  },
+  "func_8002BFE8": {
+    "address": 2147663848,
+    "size": 64
+  },
+  "func_80007500": {
+    "address": 2147513600,
+    "size": 64
+  },
+  "func_80007794": {
+    "address": 2147514260,
+    "size": 64
+  },
+  "func_80008A78": {
+    "address": 2147519096,
+    "size": 64
+  },
+  "func_80008B58": {
+    "address": 2147519320,
+    "size": 72
+  },
+  "func_800089A0": {
+    "address": 2147518880,
+    "size": 84
+  },
+  "func_800083D0": {
+    "address": 2147517392,
+    "size": 88
+  },
+  "RemoveBoxingRingExtraControls__7CCamera": {
+    "address": 2147664152,
+    "size": 92
+  },
+  "func_80008AEC": {
+    "address": 2147519212,
+    "size": 108
+  },
+  "func_80008BA0": {
+    "address": 2147519392,
+    "size": 148
+  },
+  "AddControlPoint__7CCameraP5Vec3FT1b": {
+    "address": 2147660520,
+    "size": 148
+  },
+  "func_800078E0": {
+    "address": 2147514592,
+    "size": 152
+  },
+  "CutImmediately__7CCameraf": {
+    "address": 2147663500,
+    "size": 152
+  },
+  "func_80007A1C": {
+    "address": 2147514908,
+    "size": 160
+  },
+  "func_80007978": {
+    "address": 2147514744,
+    "size": 164
+  },
+  "func_80008834": {
+    "address": 2147518516,
+    "size": 172
+  },
+  "func_800088E0": {
+    "address": 2147518688,
+    "size": 172
+  },
+  "UpdateLocalControls__7CCamera": {
+    "address": 2147663652,
+    "size": 196
+  },
+  "Reset__10CKitchenSE": {
+    "address": 2147935572,
+    "size": 200
+  },
+  "func_800082F4": {
+    "address": 2147517172,
+    "size": 220
+  },
+  "func_8002C030": {
+    "address": 2147663920,
+    "size": 232
+  },
+  "func_8002BDA0": {
+    "address": 2147663264,
+    "size": 236
+  },
+  "func_80007540": {
+    "address": 2147513664,
+    "size": 244
+  },
+  "func_80008200": {
+    "address": 2147516928,
+    "size": 244
+  },
+  "func_80009114": {
+    "address": 2147520788,
+    "size": 44
+  },
+  "func_80009140": {
+    "address": 2147520832,
+    "size": 44
+  },
+  "func_80009980": {
+    "address": 2147522944,
+    "size": 44
+  },
+  "func_800099AC": {
+    "address": 2147522988,
+    "size": 44
+  },
+  "func_80009D04": {
+    "address": 2147523844,
+    "size": 44
+  },
+  "func_80009B40": {
+    "address": 2147523392,
+    "size": 60
+  },
+  "func_80009F44": {
+    "address": 2147524420,
+    "size": 60
+  },
+  "func_800091F0": {
+    "address": 2147521008,
+    "size": 68
+  },
+  "func_80009A8C": {
+    "address": 2147523212,
+    "size": 80
+  },
+  "func_800090C0": {
+    "address": 2147520704,
+    "size": 84
+  },
+  "func_8000992C": {
+    "address": 2147522860,
+    "size": 84
+  },
+  "func_80009A38": {
+    "address": 2147523128,
+    "size": 84
+  },
+  "func_80009CAC": {
+    "address": 2147523756,
+    "size": 88
+  },
+  "func_80009C50": {
+    "address": 2147523664,
+    "size": 92
+  },
+  "func_800099D8": {
+    "address": 2147523032,
+    "size": 96
+  },
+  "func_80009BF0": {
+    "address": 2147523568,
+    "size": 96
+  },
+  "func_8002AB4C": {
+    "address": 2147658572,
+    "size": 44
+  },
+  "APP_RenderGameEnvironment__Fv": {
+    "address": 2147537412,
+    "size": 56
+  },
+  "func_80009FAC": {
+    "address": 2147524524,
+    "size": 96
+  },
+  "func_80009ADC": {
+    "address": 2147523292,
+    "size": 100
+  },
+  "func_80009B7C": {
+    "address": 2147523452,
+    "size": 116
+  },
+  "func_8000974C": {
+    "address": 2147522380,
+    "size": 180
+  },
+  "func_80009684": {
+    "address": 2147522180,
+    "size": 200
+  },
+  "func_8002B654": {
+    "address": 2147661396,
+    "size": 276
+  },
+  "SwitchOff__10CKitchenSE": {
+    "address": 2147936344,
+    "size": 276
+  },
+  "func_8002A6A8": {
+    "address": 2147657384,
+    "size": 288
+  },
+  "func_80009800": {
+    "address": 2147522560,
+    "size": 300
+  },
+  "func_80007D10": {
+    "address": 2147515664,
+    "size": 356
+  },
+  "CAM_SetViewMatrix__FP10PSR_MATRIXP5Vec3FN21": {
+    "address": 2147655824,
+    "size": 392
+  },
+  "Initialise__7CCamera": {
+    "address": 2147656216,
+    "size": 408
+  },
+  "ObjectInRange__12CEnvironmentP5Vec3Ff": {
+    "address": 2147684960,
+    "size": 432
+  },
+  "ProcessPropGenerators__12CEnvironment": {
+    "address": 2147669740,
+    "size": 560
+  },
+  "ProcessWeaponGenerators__12CEnvironment": {
+    "address": 2147670300,
+    "size": 1004
+  },
+  "func_80061DA4": {
+    "address": 2147884452,
+    "size": 1024
+  },
+  "DetermineFinalSkeletonMatrices__11CPlayerAnim": {
+    "address": 2147712540,
+    "size": 1056
+  },
+  "SetPlayerLighting__12CPlayerLight": {
+    "address": 2147738696,
+    "size": 1060
+  },
+  "func_80048318": {
+    "address": 2147779352,
+    "size": 1088
+  },
+  "PlayerHasFinishedIntro__11CPlayerAnim": {
+    "address": 2147710788,
+    "size": 1200
+  },
+  "func_8006160C": {
+    "address": 2147882508,
+    "size": 1216
+  },
+  "ProcessAndResolveCollisionChecking__14CPlyrCollisionP5Vec3Fb": {
+    "address": 2147730576,
+    "size": 1224
+  },
+  "Reset__4COSD": {
+    "address": 2147874008,
+    "size": 1320
+  },
+  "RenderHealthBar1__4COSDUc": {
+    "address": 2147892556,
+    "size": 1392
+  },
+  "RenderHealthBar2__4COSDUc": {
+    "address": 2147893948,
+    "size": 1412
+  },
+  "RenderStaticOSDParts__4COSDUc": {
+    "address": 2147891076,
+    "size": 1480
+  },
+  "UpdateCarried__13CPlayerObjectP10PSR_MATRIX": {
+    "address": 2147766656,
+    "size": 1532
+  },
+  "ProcessExternalInteractions__11CPlayerAnimUc": {
+    "address": 2147716796,
+    "size": 1536
+  },
+  "func_80060C4C": {
+    "address": 2147880012,
+    "size": 1688
+  },
+  "func_800D0144": {
+    "address": 2148335940,
+    "size": 112
+  },
+  "DamagePlayer__12CPlayerStatsfb": {
+    "address": 2147775888,
+    "size": 1804
+  },
+  "StartShake__7CCamerafUsUc": {
+    "address": 2147658496,
+    "size": 76
+  },
+  "func_8000D248": {
+    "address": 2147537480,
+    "size": 108
+  },
+  "func_8000D814": {
+    "address": 2147538964,
+    "size": 192
+  },
+  "func_8000D748": {
+    "address": 2147538760,
+    "size": 204
+  },
+  "func_80070A6C": {
+    "address": 2147945068,
+    "size": 68
+  },
+  "func_80070AB0": {
+    "address": 2147945136,
+    "size": 180
+  },
+  "func_800700AC": {
+    "address": 2147942572,
+    "size": 56
+  },
+  "func_800700E4": {
+    "address": 2147942628,
+    "size": 212
+  },
+  "func_800701B8": {
+    "address": 2147942840,
+    "size": 4
+  },
+  "func_800701BC": {
+    "address": 2147942844,
+    "size": 20
+  },
+  "func_80007634": {
+    "address": 2147513908,
+    "size": 352
+  },
+  "CalcThrowVelocity__12CEnvironmentP5Vec3FUc": {
+    "address": 2147686296,
+    "size": 432
+  },
+  "func_800706C4": {
+    "address": 2147944132,
+    "size": 440
+  },
+  "func_8002D35C": {
+    "address": 2147668828,
+    "size": 452
+  },
+  "func_80009478": {
+    "address": 2147521656,
+    "size": 492
+  },
+  "func_8007087C": {
+    "address": 2147944572,
+    "size": 496
+  },
+  "ResetTextures__10CKitchenSEb": {
+    "address": 2147935824,
+    "size": 520
+  },
+  "ThrowObject__12CEnvironmentUcUcUcP5Vec3FT4Uc": {
+    "address": 2147687464,
+    "size": 540
+  },
+  "LoadAndInitialiseData__9CMarketSE": {
+    "address": 2147943556,
+    "size": 152
+  },
+  "func_8007051C": {
+    "address": 2147943708,
+    "size": 340
+  },
+  "func_80070670": {
+    "address": 2147944048,
+    "size": 84
+  },
+  "func_80009234": {
+    "address": 2147521076,
+    "size": 580
+  },
+  "func_8006E170": {
+    "address": 2147934576,
+    "size": 76
+  },
+  "func_8006E61C": {
+    "address": 2147935772,
+    "size": 52
+  },
+  "func_8002C174": {
+    "address": 2147664244,
+    "size": 44
+  },
+  "func_8006FA64": {
+    "address": 2147940964,
+    "size": 36
+  },
+  "func_80031690": {
+    "address": 2147686032,
+    "size": 28
+  },
+  "func_800316AC": {
+    "address": 2147686060,
+    "size": 92
+  },
+  "func_80031708": {
+    "address": 2147686152,
+    "size": 136
+  },
+  "stub_80031790": {
+    "address": 2147686288,
+    "size": 8
+  },
+  "func_80031ECC": {
+    "address": 2147688140,
+    "size": 76
+  },
+  "func_80030E00": {
+    "address": 2147683840,
+    "size": 100
+  },
+  "stub_8006FA88": {
+    "address": 2147941000,
+    "size": 8
+  },
+  "func_80031560": {
+    "address": 2147685728,
+    "size": 304
+  },
+  "func_8002C1A0": {
+    "address": 2147664288,
+    "size": 148
+  },
+  "func_8002C234": {
+    "address": 2147664436,
+    "size": 156
+  },
+  "func_80031F18": {
+    "address": 2147688216,
+    "size": 164
+  },
+  "func_80031B60": {
+    "address": 2147687264,
+    "size": 200
+  },
+  "func_800795E8": {
+    "address": 2147980776,
+    "size": 76
+  },
+  "func_8006C540": {
+    "address": 2147927360,
+    "size": 104
+  },
+  "func_800779E0": {
+    "address": 2147973600,
+    "size": 104
+  },
+  "func_80068E7C": {
+    "address": 2147913340,
+    "size": 152
+  },
+  "LoadAndInitialiseData__10CHauntedSE": {
+    "address": 2147929028,
+    "size": 160
+  },
+  "func_8006CC64": {
+    "address": 2147929188,
+    "size": 184
+  },
+  "func_80076950": {
+    "address": 2147969360,
+    "size": 184
+  },
+  "func_80076880": {
+    "address": 2147969152,
+    "size": 208
+  },
+  "func_80074E1C": {
+    "address": 2147962396,
+    "size": 324
+  },
+  "func_8006AF90": {
+    "address": 2147921808,
+    "size": 336
+  },
+  "func_8007672C": {
+    "address": 2147968812,
+    "size": 340
+  },
+  "func_80068CF4": {
+    "address": 2147912948,
+    "size": 392
+  },
+  "LoadAndInitialiseData__11CWildWestSE": {
+    "address": 2147972532,
+    "size": 440
+  },
+  "func_80077D08": {
+    "address": 2147974408,
+    "size": 460
+  },
+  "func_800773C8": {
+    "address": 2147972040,
+    "size": 492
+  },
+  "SCRAP_CarCubeDestroyed__FP5Vec3F": {
+    "address": 2147952700,
+    "size": 552
+  },
+  "func_8001F0C4": {
+    "address": 2147610820,
+    "size": 68
+  },
+  "Reset__12CEnvironment": {
+    "address": 2147678728,
+    "size": 588
+  },
+  "func_8002B3BC": {
+    "address": 2147660732,
+    "size": 664
+  },
+  "Render__12CEnvironment": {
+    "address": 2147680248,
+    "size": 732
+  },
+  "func_8002A3B0": {
+    "address": 2147656624,
+    "size": 760
+  },
+  "func_8002A7C8": {
+    "address": 2147657672,
+    "size": 824
+  },
+  "func_8002AB78": {
+    "address": 2147658616,
+    "size": 836
+  },
+  "LoadAndInitialise__12CEnvironmentUc": {
+    "address": 2147677844,
+    "size": 884
+  },
+  "func_8002FC74": {
+    "address": 2147679348,
+    "size": 900
+  },
+  "DestroyObject__12CEnvironmentUcUcb": {
+    "address": 2147683940,
+    "size": 1020
+  },
+  "ActivateObject__12CEnvironmentUcUcP5Vec3FT3PFP5Vec3F_vUc": {
+    "address": 2147682152,
+    "size": 1688
+  },
+  "func_8002DEB0": {
+    "address": 2147671728,
+    "size": 1028
+  },
+  "SetLookatPoint__7CCamera": {
+    "address": 2147659452,
+    "size": 1068
+  },
+  "ResetFlamers__8CHazardsUc": {
+    "address": 2147673272,
+    "size": 1076
+  },
+  "func_8002EDA8": {
+    "address": 2147675560,
+    "size": 1420
+  },
+  "func_8002B768": {
+    "address": 2147661672,
+    "size": 1580
+  },
+  "TestLevelSpecificCollision__10CKitchenSEP10COL_SPHEREP5Vec3F": {
+    "address": 2147936620,
+    "size": 956
+  },
+  "LoadAndInitialiseData__10CKitchenSE": {
+    "address": 2147934652,
+    "size": 920
+  },
+  "func_80068190": {
+    "address": 2147910032,
+    "size": 692
+  },
+  "func_80068674": {
+    "address": 2147911284,
+    "size": 932
+  },
+  "func_80068A18": {
+    "address": 2147912216,
+    "size": 732
+  },
+  "SE_CreateSpecialEventClass__FUc": {
+    "address": 2147942864,
+    "size": 692
+  },
+  "func_80072570": {
+    "address": 2147951984,
+    "size": 716
+  }
+}

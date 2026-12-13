@@ -1,0 +1,222 @@
+#define r0 0
+#define r1 1
+#define r2 2
+#define r3 3
+#define r4 4
+#define r5 5
+#define r6 6
+#define r7 7
+#define r8 8
+#define r9 9
+#define r10 10
+#define r11 11
+#define r12 12
+#define r13 13
+#define r14 14
+#define r15 15
+#define r16 16
+#define r17 17
+#define r18 18
+#define r19 19
+#define r20 20
+#define r21 21
+#define r22 22
+#define r23 23
+#define r24 24
+#define r25 25
+#define r26 26
+#define r27 27
+#define r28 28
+#define r29 29
+#define r30 30
+#define r31 31
+#define f0 0
+#define f1 1
+#define f2 2
+#define f3 3
+#define f4 4
+#define f5 5
+#define f6 6
+#define f7 7
+#define f8 8
+#define f9 9
+#define f10 10
+#define f11 11
+#define f12 12
+#define f13 13
+#define f14 14
+#define f15 15
+#define f16 16
+#define f17 17
+#define f18 18
+#define f19 19
+#define f20 20
+#define f21 21
+#define f22 22
+#define f23 23
+#define f24 24
+#define f25 25
+#define f26 26
+#define f27 27
+#define f28 28
+#define f29 29
+#define f30 30
+#define f31 31
+#define cr0 0
+#define cr1 1
+#define cr2 2
+#define cr3 3
+#define cr4 4
+#define cr5 5
+#define cr6 6
+#define cr7 7
+.section .text.func_8007E290,"ax"
+.globl func_8007E290
+func_8007E290:
+    mfxer r5
+    stw r5, 0x348(r31)
+    mfctr r5
+    stw r5, 0x350(r31)
+    mfspr r5, 0x3f0
+    stw r5, 0x380(r31)
+    mfspr r5, 0x3f1
+    stw r5, 0x388(r31)
+    mfibatu r5, 0
+    stw r5, 0x398(r31)
+    mfibatl r5, 0
+    stw r5, 0x3a0(r31)
+    mfibatu r5, 1
+    stw r5, 0x3a8(r31)
+    mfibatl r5, 1
+    stw r5, 0x3b0(r31)
+    mfibatu r5, 2
+    stw r5, 0x3b8(r31)
+    mfibatl r5, 2
+    stw r5, 0x3c0(r31)
+    mfibatu r5, 3
+    stw r5, 0x3c8(r31)
+    mfibatl r5, 3
+    stw r5, 0x3d0(r31)
+    mfdbatu r5, 0
+    stw r5, 0x3d8(r31)
+    mfdbatl r5, 0
+    stw r5, 0x3e0(r31)
+    mfdbatu r5, 1
+    stw r5, 0x3e8(r31)
+    mfdbatl r5, 1
+    stw r5, 0x3f0(r31)
+    mfdbatu r5, 2
+    stw r5, 0x3f8(r31)
+    mfdbatl r5, 2
+    stw r5, 0x400(r31)
+    mfdbatu r5, 3
+    stw r5, 0x408(r31)
+    mfdbatl r5, 3
+    stw r5, 0x410(r31)
+    mfsr r5, 0
+    stw r5, 0x500(r31)
+    mfsr r5, 1
+    stw r5, 0x508(r31)
+    mfsr r5, 2
+    stw r5, 0x510(r31)
+    mfsr r5, 3
+    stw r5, 0x518(r31)
+    mfsr r5, 4
+    stw r5, 0x520(r31)
+    mfsr r5, 5
+    stw r5, 0x528(r31)
+    mfsr r5, 6
+    stw r5, 0x530(r31)
+    mfsr r5, 7
+    stw r5, 0x538(r31)
+    mfsr r5, 8
+    stw r5, 0x540(r31)
+    mfsr r5, 9
+    stw r5, 0x548(r31)
+    mfsr r5, 0xa
+    stw r5, 0x550(r31)
+    mfsr r5, 0xb
+    stw r5, 0x558(r31)
+    mfsr r5, 0xc
+    stw r5, 0x560(r31)
+    mfsr r5, 0xd
+    stw r5, 0x568(r31)
+    mfsr r5, 0xe
+    stw r5, 0x570(r31)
+    mfsr r5, 0xf
+    stw r5, 0x578(r31)
+    mfspr r5, 0x110
+    stw r5, 0x418(r31)
+    mfspr r5, 0x111
+    stw r5, 0x420(r31)
+    mfspr r5, 0x112
+    stw r5, 0x428(r31)
+    mfspr r5, 0x113
+    stw r5, 0x430(r31)
+    mfdar r5
+    stw r5, 0x438(r31)
+    mfdsisr r5
+    stw r5, 0x440(r31)
+    mfspr r5, 0x11a
+    stw r5, 0x448(r31)
+    mfspr r5, 0x3f5
+    stw r5, 0x450(r31)
+    mfspr r5, 0x11c
+    stw r5, 0x458(r31)
+    mfspr r5, 0x11d
+    stw r5, 0x460(r31)
+    mfspr r5, 0x3f9
+    stw r5, 0x468(r31)
+    mfspr r5, 0x16
+    stw r5, 0x470(r31)
+    mfspr r5, 0x3f2
+    stw r5, 0x478(r31)
+    mfspr r5, 0x3b9
+    stw r5, 0x480(r31)
+    mfspr r5, 0x3ba
+    stw r5, 0x488(r31)
+    mfspr r5, 0x3bd
+    stw r5, 0x490(r31)
+    mfspr r5, 0x3be
+    stw r5, 0x498(r31)
+    mfspr r5, 0x3bb
+    stw r5, 0x4a0(r31)
+    mfspr r5, 0x3b8
+    stw r5, 0x4a8(r31)
+    mfspr r5, 0x3bc
+    stw r5, 0x4b0(r31)
+    mfspr r5, 0x3fc
+    stw r5, 0x4b8(r31)
+    mfspr r5, 0x3fd
+    stw r5, 0x4c0(r31)
+    mfspr r5, 0x3fe
+    stw r5, 0x4c8(r31)
+    mficcr r5
+    stw r5, 0x4d0(r31)
+    mfspr r5, 0x19
+    stw r5, 0x4d8(r31)
+    mfpvr r5
+    stw r5, 0x4e0(r31)
+    mfspr r5, 0x39b
+    stw r5, 0x4f0(r31)
+    mfspr r5, 0x39a
+    stw r5, 0x4e8(r31)
+    mfspr r5, 0x399
+    stw r5, 0x4f8(r31)
+    mfspr r5, 0x398
+    stw r5, 0x390(r31)
+    blr 
+    stw r31, 0xdf8(0)
+    mfspr r31, 0x1a
+    stw r31, 0xdf4(0)
+    mfspr r31, 0x1b
+    stw r31, 0xdf0(0)
+    mfmsr r31
+    ori r31, r31, 0x30
+    mtspr 0x1b, r31
+    lis r31, -0x7ff9
+    ori r31, r31, 0xe5a8
+    mtspr 0x1a, r31
+    mflr r31
+    stw r31, 0xdec(0)
+    bl func_8007E4DC

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXSetTexCoordGen2",
+    "address": 2148160268,
+    "size": 640
+  },
+  {
+    "name": "GXInitFifoLimits",
+    "address": 2148154700,
+    "size": 12
+  },
+  {
+    "name": "__GXFifoReadEnable",
+    "address": 2148155528,
+    "size": 36
+  },
+  {
+    "name": "__GXFifoReadDisable",
+    "address": 2148155564,
+    "size": 36
+  },
+  {
+    "name": "__GXFifoLink",
+    "address": 2148155600,
+    "size": 52
+  },
+  {
+    "name": "__GXWriteFifoIntEnable",
+    "address": 2148155652,
+    "size": 48
+  },
+  {
+    "name": "__GXWriteFifoIntReset",
+    "address": 2148155700,
+    "size": 48
+  },
+  {
+    "name": "GXGetGPFifo",
+    "address": 2148155824,
+    "size": 8
+  },
+  {
+    "name": "GXSetMisc",
+    "address": 2148160968,
+    "size": 148
+  },
+  {
+    "name": "GXReadDrawSync",
+    "address": 2148161752,
+    "size": 12
+  },
+  {
+    "name": "GXPixModeSync",
+    "address": 2148161892,
+    "size": 36
+  },
+  {
+    "name": "__GXSendFlushPrim",
+    "address": 2148163140,
+    "size": 136
+  },
+  {
+    "name": "GXSetLineWidth",
+    "address": 2148163276,
+    "size": 64
+  },
+  {
+    "name": "GXSetPointSize",
+    "address": 2148163340,
+    "size": 64
+  },
+  {
+    "name": "GXEnableTexOffsets",
+    "address": 2148163404,
+    "size": 72
+  },
+  {
+    "name": "GXClearGPMetric",
+    "address": 2148184860,
+    "size": 16
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "func_800AD6B0",
+    "address": 2148193968,
+    "size": 360
+  },
+  {
+    "name": "GXSetChanCtrl",
+    "address": 2148167696,
+    "size": 184
+  },
+  {
+    "name": "func_800A70C8",
+    "address": 2148167880,
+    "size": 100
+  },
+  {
+    "name": "GXGetTexBufferSize",
+    "address": 2148167980,
+    "size": 348
+  },
+  {
+    "name": "__GetImageTileCount",
+    "address": 2148168328,
+    "size": 200
+  },
+  {
+    "name": "GXInitTlutObj",
+    "address": 2148170040,
+    "size": 56
+  },
+  {
+    "name": "GXInitTexCacheRegion",
+    "address": 2148170248,
+    "size": 244
+  },
+  {
+    "name": "GXInitTlutRegion",
+    "address": 2148170492,
+    "size": 56
+  },
+  {
+    "name": "GXSetTevIndirect",
+    "address": 2148172052,
+    "size": 108
+  },
+  {
+    "name": "GXSetIndTexCoordScale",
+    "address": 2148172160,
+    "size": 324
+  },
+  {
+    "name": "GXSetNumIndStages",
+    "address": 2148172484,
+    "size": 36
+  },
+  {
+    "name": "GXSetTevDirect",
+    "address": 2148172520,
+    "size": 72
+  },
+  {
+    "name": "__GXSetIndirectMask",
+    "address": 2148172596,
+    "size": 48
+  },
+  {
+    "name": "__GXFlushTextureState",
+    "address": 2148172644,
+    "size": 36
+  },
+  {
+    "name": "GXInvalidateTexAll",
+    "address": 2148170548,
+    "size": 72
+  },
+  {
+    "name": "GXSetTevColor",
+    "address": 2148173164,
+    "size": 124
+  }
+]

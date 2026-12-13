@@ -1,0 +1,82 @@
+[
+  {
+    "name": "func_800A6BCC",
+    "address": 2148166604,
+    "size": 400
+  },
+  {
+    "name": "GXInitTexObjLOD",
+    "address": 2148169188,
+    "size": 356
+  },
+  {
+    "name": "GXSetDispCopyYScale",
+    "address": 2148164928,
+    "size": 204
+  },
+  {
+    "name": "GXSetFog",
+    "address": 2148180708,
+    "size": 548
+  },
+  {
+    "name": "OSDisableInterrupts",
+    "address": 2148053088,
+    "size": 20
+  },
+  {
+    "name": "OSEnableInterrupts",
+    "address": 2148053108,
+    "size": 20
+  },
+  {
+    "name": "OSRestoreInterrupts",
+    "address": 2148053128,
+    "size": 36
+  },
+  {
+    "name": "OSGetConsoleType",
+    "address": 2148042236,
+    "size": 40
+  },
+  {
+    "name": "OSGetArenaLo",
+    "address": 2148047412,
+    "size": 8
+  },
+  {
+    "name": "OSGetArenaHi",
+    "address": 2148047404,
+    "size": 8
+  },
+  {
+    "name": "OSSetArenaLo",
+    "address": 2148047428,
+    "size": 8
+  },
+  {
+    "name": "OSSetArenaHi",
+    "address": 2148047420,
+    "size": 8
+  },
+  {
+    "name": "DSPCheckMailToDSP",
+    "address": 2148338048,
+    "size": 16
+  },
+  {
+    "name": "func_800D0990",
+    "address": 2148338064,
+    "size": 16
+  },
+  {
+    "name": "DSPReadMailFromDSP",
+    "address": 2148338080,
+    "size": 24
+  },
+  {
+    "name": "DSPSendMailToDSP",
+    "address": 2148338104,
+    "size": 20
+  }
+]

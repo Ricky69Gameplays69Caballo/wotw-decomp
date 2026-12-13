@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXSetVtxDesc",
+    "address": 2148155832,
+    "size": 620
+  },
+  {
+    "name": "func_800A4424",
+    "address": 2148156452,
+    "size": 648
+  },
+  {
+    "name": "__GXSetVCD",
+    "address": 2148157100,
+    "size": 188
+  },
+  {
+    "name": "__GXCalculateVLim",
+    "address": 2148157288,
+    "size": 292
+  },
+  {
+    "name": "GXClearVtxDesc",
+    "address": 2148158016,
+    "size": 56
+  },
+  {
+    "name": "GXSetVtxAttrFmt",
+    "address": 2148158072,
+    "size": 604
+  },
+  {
+    "name": "GXSetVtxAttrFmtv",
+    "address": 2148158676,
+    "size": 640
+  },
+  {
+    "name": "__GXSetVAT",
+    "address": 2148159316,
+    "size": 156
+  },
+  {
+    "name": "GXSetArray",
+    "address": 2148160112,
+    "size": 140
+  },
+  {
+    "name": "GXInvalidateVtxCache",
+    "address": 2148160252,
+    "size": 16
+  },
+  {
+    "name": "__GXSetMatrixIndex",
+    "address": 2148175584,
+    "size": 132
+  },
+  {
+    "name": "GXSetCurrentMtx",
+    "address": 2148174912,
+    "size": 52
+  },
+  {
+    "name": "__GXSetViewport",
+    "address": 2148175144,
+    "size": 144
+  },
+  {
+    "name": "GXSetViewport",
+    "address": 2148175288,
+    "size": 72
+  },
+  {
+    "name": "func_800A488C",
+    "address": 2148157580,
+    "size": 436
+  },
+  {
+    "name": "func_800A4FF0",
+    "address": 2148159472,
+    "size": 640
+  }
+]

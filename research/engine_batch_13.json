@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXSetProjection",
+    "address": 2148174448,
+    "size": 164
+  },
+  {
+    "name": "GXSetProjectionv",
+    "address": 2148174612,
+    "size": 140
+  },
+  {
+    "name": "GXLoadPosMtxImm",
+    "address": 2148174752,
+    "size": 80
+  },
+  {
+    "name": "GXLoadNrmMtxImm",
+    "address": 2148174832,
+    "size": 80
+  },
+  {
+    "name": "GXLoadTexMtxImm",
+    "address": 2148174964,
+    "size": 180
+  },
+  {
+    "name": "GXLoadLightObjImm",
+    "address": 2148167032,
+    "size": 124
+  },
+  {
+    "name": "func_800B5D64",
+    "address": 2148228452,
+    "size": 88
+  },
+  {
+    "name": "func_800B8AEC",
+    "address": 2148240108,
+    "size": 40
+  },
+  {
+    "name": "func_800B5DBC",
+    "address": 2148228540,
+    "size": 388
+  },
+  {
+    "name": "func_800B5F40",
+    "address": 2148228928,
+    "size": 84
+  },
+  {
+    "name": "GXCopyTex",
+    "address": 2148166152,
+    "size": 396
+  },
+  {
+    "name": "GXSetFogRangeAdj",
+    "address": 2148181256,
+    "size": 292
+  },
+  {
+    "name": "GXClearBoundingBox",
+    "address": 2148166548,
+    "size": 56
+  },
+  {
+    "name": "PSR_RegisterMalloc",
+    "address": 2148245108,
+    "size": 12
+  },
+  {
+    "name": "func_800B9F20",
+    "address": 2148245280,
+    "size": 12
+  },
+  {
+    "name": "func_800B9DFC",
+    "address": 2148244988,
+    "size": 12
+  }
+]

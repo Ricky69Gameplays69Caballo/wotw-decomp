@@ -1,0 +1,13 @@
+SECTIONS
+{
+    .init BIND(0X80003100)      : { *(.init) }
+    .text BIND(0X800034A0)      : { *(.text) }
+    .ctors BIND(0X800EEAC0)     : { *(.ctors) }
+    .rodata BIND(0X800EEB60)    : { *(.rodata) }
+    .data BIND(0X800FB580)     : { *(.data) }
+    .bss BIND(0X80192480)       : { *(.bss) }
+    .sdata BIND(0X802593A0)     : { *(.sdata) }
+    .sbss                        : { *(.sbss) }
+    .sdata2 BIND(0X80259F80)     : { *(.sdata2) }
+    .sbss2                      : { *(.sbss2) }
+}

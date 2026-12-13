@@ -1,0 +1,82 @@
+[
+  {
+    "name": "func_800B4018",
+    "address": 2148220952,
+    "size": 48
+  },
+  {
+    "name": "func_800B4B74",
+    "address": 2148223860,
+    "size": 60
+  },
+  {
+    "name": "PSR_SetNumberOfLightsStatic",
+    "address": 2148228044,
+    "size": 60
+  },
+  {
+    "name": "func_800ABDAC",
+    "address": 2148187564,
+    "size": 64
+  },
+  {
+    "name": "CHR_ReturnSkinnedJointPosition",
+    "address": 2148207288,
+    "size": 68
+  },
+  {
+    "name": "func_800B26E8",
+    "address": 2148214504,
+    "size": 68
+  },
+  {
+    "name": "func_800B425C",
+    "address": 2148221532,
+    "size": 72
+  },
+  {
+    "name": "func_800B42A4",
+    "address": 2148221604,
+    "size": 72
+  },
+  {
+    "name": "CHR_ReturnAnimWithID",
+    "address": 2148201516,
+    "size": 76
+  },
+  {
+    "name": "func_800AD5F0",
+    "address": 2148193776,
+    "size": 96
+  },
+  {
+    "name": "func_800B7F84",
+    "address": 2148237188,
+    "size": 76
+  },
+  {
+    "name": "func_800B1B00",
+    "address": 2148211456,
+    "size": 80
+  },
+  {
+    "name": "func_800AD818",
+    "address": 2148194328,
+    "size": 88
+  },
+  {
+    "name": "PSR_SFX_SetInterfaceAngle",
+    "address": 2148221436,
+    "size": 96
+  },
+  {
+    "name": "PSR_SetAmbientLightStatic",
+    "address": 2148227948,
+    "size": 96
+  },
+  {
+    "name": "PSR_SetShadowVolumeColour",
+    "address": 2148245536,
+    "size": 144
+  }
+]

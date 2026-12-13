@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXPokeAlphaMode",
+    "address": 2148161928,
+    "size": 20
+  },
+  {
+    "name": "GXPokeAlphaRead",
+    "address": 2148161948,
+    "size": 32
+  },
+  {
+    "name": "GXPokeAlphaUpdate",
+    "address": 2148161980,
+    "size": 24
+  },
+  {
+    "name": "GXPokeBlendMode",
+    "address": 2148162004,
+    "size": 100
+  },
+  {
+    "name": "GXPokeColorUpdate",
+    "address": 2148162104,
+    "size": 24
+  },
+  {
+    "name": "GXPokeDstAlpha",
+    "address": 2148162128,
+    "size": 36
+  },
+  {
+    "name": "GXPokeDither",
+    "address": 2148162164,
+    "size": 24
+  },
+  {
+    "name": "GXPokeZMode",
+    "address": 2148162188,
+    "size": 32
+  },
+  {
+    "name": "__GXSetDirtyState",
+    "address": 2148162804,
+    "size": 128
+  },
+  {
+    "name": "PSR_SetCurrentBackgroundTexture",
+    "address": 2148226456,
+    "size": 12
+  },
+  {
+    "name": "PSR_SetRendererMaximum",
+    "address": 2148245072,
+    "size": 36
+  },
+  {
+    "name": "PSR_SetShadowVolumeIntensity",
+    "address": 2148245496,
+    "size": 40
+  },
+  {
+    "name": "PSR_SetShadowVolumeMode",
+    "address": 2148245680,
+    "size": 12
+  },
+  {
+    "name": "func_800B5F94",
+    "address": 2148229012,
+    "size": 96
+  },
+  {
+    "name": "func_800B6A90",
+    "address": 2148231824,
+    "size": 8
+  },
+  {
+    "name": "func_800B6A98",
+    "address": 2148231832,
+    "size": 8
+  }
+]

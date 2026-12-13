@@ -1,0 +1,19 @@
+# Whole-game checkpoint 543 — resource-open draft
+
+Date: 2026-10-24  
+Target: Tom and Jerry: War of the Whiskers, GameCube GTJE5L revision 0  
+Pristine DOL SHA-1: `a88f43e9a1ca1e2c09ad48f106d9341825ac54ab`
+
+## Work added
+
+- Added an assembly-guided draft for `func_800BF520` (`0x800BF520`, 520 bytes) to `research/unverified_candidates.cpp`.
+- Added `research/FUNC_800BF520_FIRST_DRAFT.md`. The draft covers resource size lookup, open-slot search, control/buffer allocation, control-object initialization, and post-open dispatch. Function-pointer roles and control fields remain provisional.
+- Verified progress remains 1,631 / 2,488 routines and 38.64% of game-code bytes. The generated inventory remains stale and excludes draft-only checkpoints 530–543.
+
+## Verification policy
+
+The new source body is explicitly marked UNVERIFIED and has not been compiled or executed. No verifier, compiler, build, emulator, runtime, or inventory generator was run.
+
+## Next work
+
+Continue translating remaining assembly fallbacks into source drafts marked UNVERIFIED. Keep draft estimates separate from verified counts and coverage.

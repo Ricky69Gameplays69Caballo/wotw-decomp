@@ -1,0 +1,31 @@
+# Compiler binaries
+mwcc_compiler/
+
+# Build artifacts
+*.o
+*.elf
+*.map
+*.dol
+
+# Temporary files
+*.dump
+.vscode/
+game/
+
+# Local research dependencies and generated reports
+tools/local/
+build/
+.venv/
+__pycache__/
+*.pyc
+*.iso
+*.rvz
+*.gcm
+
+# Never upload: ROM pieces, proprietary compilers, personal / AI notes, the old PC port
+DO NOT UPLOAD/
+baserom.dol
+compiler/
+port/
+.claude/
+*.log

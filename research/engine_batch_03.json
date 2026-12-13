@@ -1,0 +1,82 @@
+[
+  {
+    "name": "func_800B7058",
+    "address": 2148233304,
+    "size": 992
+  },
+  {
+    "name": "func_800B7C04",
+    "address": 2148236292,
+    "size": 360
+  },
+  {
+    "name": "func_800AEDA0",
+    "address": 2148199840,
+    "size": 236
+  },
+  {
+    "name": "func_800AF478",
+    "address": 2148201592,
+    "size": 188
+  },
+  {
+    "name": "CHR_UndoOverrideSkinnedCharacterShader",
+    "address": 2148208388,
+    "size": 100
+  },
+  {
+    "name": "CHR_OverrideSkinnedCharacterShader",
+    "address": 2148208488,
+    "size": 208
+  },
+  {
+    "name": "func_800BAF00",
+    "address": 2148249344,
+    "size": 416
+  },
+  {
+    "name": "CHRI_InitCharacterFrame",
+    "address": 2148200876,
+    "size": 596
+  },
+  {
+    "name": "func_800AE640",
+    "address": 2148197952,
+    "size": 68
+  },
+  {
+    "name": "func_800AE684",
+    "address": 2148198020,
+    "size": 112
+  },
+  {
+    "name": "func_800B2808",
+    "address": 2148214792,
+    "size": 104
+  },
+  {
+    "name": "func_800B7D6C",
+    "address": 2148236652,
+    "size": 344
+  },
+  {
+    "name": "GXInitLightPos",
+    "address": 2148167004,
+    "size": 16
+  },
+  {
+    "name": "GXInitLightColor",
+    "address": 2148167020,
+    "size": 12
+  },
+  {
+    "name": "GXSetNumChans",
+    "address": 2148167636,
+    "size": 60
+  },
+  {
+    "name": "PSR_SetDirectionalLightStatic",
+    "address": 2148228104,
+    "size": 240
+  }
+]

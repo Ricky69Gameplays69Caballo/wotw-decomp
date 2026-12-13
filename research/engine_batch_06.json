@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GXSetTevOp",
+    "address": 2148172680,
+    "size": 140
+  },
+  {
+    "name": "GXSetTevColorIn",
+    "address": 2148172820,
+    "size": 68
+  },
+  {
+    "name": "GXSetTevAlphaIn",
+    "address": 2148172888,
+    "size": 68
+  },
+  {
+    "name": "GXSetTevColorOp",
+    "address": 2148172956,
+    "size": 104
+  },
+  {
+    "name": "GXSetTevAlphaOp",
+    "address": 2148173060,
+    "size": 104
+  },
+  {
+    "name": "GXSetTevKColor",
+    "address": 2148173288,
+    "size": 116
+  },
+  {
+    "name": "GXSetTevKColorSel",
+    "address": 2148173404,
+    "size": 92
+  },
+  {
+    "name": "GXSetTevKAlphaSel",
+    "address": 2148173496,
+    "size": 92
+  },
+  {
+    "name": "GXSetTevSwapMode",
+    "address": 2148173588,
+    "size": 72
+  },
+  {
+    "name": "GXSetTevSwapModeTable",
+    "address": 2148173660,
+    "size": 128
+  },
+  {
+    "name": "GXSetAlphaCompare",
+    "address": 2148173788,
+    "size": 68
+  },
+  {
+    "name": "GXSetZTexture",
+    "address": 2148173856,
+    "size": 140
+  },
+  {
+    "name": "GXSetTevOrder",
+    "address": 2148173996,
+    "size": 412
+  },
+  {
+    "name": "GXSetNumTevStages",
+    "address": 2148174408,
+    "size": 40
+  },
+  {
+    "name": "GXSetTexRegionCallback",
+    "address": 2148170620,
+    "size": 20
+  },
+  {
+    "name": "GXSetTlutRegionCallback",
+    "address": 2148170640,
+    "size": 20
+  }
+]

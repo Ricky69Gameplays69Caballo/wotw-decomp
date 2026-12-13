@@ -1,0 +1,82 @@
+[
+  {
+    "name": "CHR_SetNumberOfLights",
+    "address": 2148207356,
+    "size": 76
+  },
+  {
+    "name": "func_800B0B48",
+    "address": 2148207432,
+    "size": 72
+  },
+  {
+    "name": "CHR_SetDirectionalLight",
+    "address": 2148207504,
+    "size": 76
+  },
+  {
+    "name": "func_800B5CF8",
+    "address": 2148228344,
+    "size": 32
+  },
+  {
+    "name": "func_800B5D18",
+    "address": 2148228376,
+    "size": 32
+  },
+  {
+    "name": "func_800B5D38",
+    "address": 2148228408,
+    "size": 32
+  },
+  {
+    "name": "PSR_SetCurrentLightingEnv",
+    "address": 2148228440,
+    "size": 12
+  },
+  {
+    "name": "func_800B5AF4",
+    "address": 2148227828,
+    "size": 16
+  },
+  {
+    "name": "GXSetChanAmbColor",
+    "address": 2148167156,
+    "size": 240
+  },
+  {
+    "name": "GXSetChanMatColor",
+    "address": 2148167396,
+    "size": 240
+  },
+  {
+    "name": "GXSetDispCopyFrame2Field",
+    "address": 2148164236,
+    "size": 36
+  },
+  {
+    "name": "GXSetCopyClamp",
+    "address": 2148164272,
+    "size": 88
+  },
+  {
+    "name": "GXSetCopyClear",
+    "address": 2148165132,
+    "size": 120
+  },
+  {
+    "name": "GXSetCopyFilter",
+    "address": 2148165252,
+    "size": 520
+  },
+  {
+    "name": "GXSetDispCopyGamma",
+    "address": 2148165772,
+    "size": 20
+  },
+  {
+    "name": "GXCopyDisp",
+    "address": 2148165792,
+    "size": 360
+  }
+]

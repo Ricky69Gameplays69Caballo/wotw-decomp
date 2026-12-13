@@ -1,0 +1,13 @@
+[
+  {
+    "name": "PSR_SetProjectionMatrices",
+    "address": 2148239260,
+    "size": 320
+  },
+  {
+    "name": "func_800B6DC8",
+    "address": 2148232648,
+    "size": 64,
+    "dependencies": ["func_800B8524"]
+  }
+]

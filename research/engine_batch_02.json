@@ -1,0 +1,82 @@
+[
+  {
+    "name": "func_800AD650",
+    "address": 2148193872,
+    "size": 96
+  },
+  {
+    "name": "func_800AD870",
+    "address": 2148194416,
+    "size": 112
+  },
+  {
+    "name": "func_800AFC98",
+    "address": 2148203672,
+    "size": 196
+  },
+  {
+    "name": "func_800B272C",
+    "address": 2148214572,
+    "size": 132
+  },
+  {
+    "name": "func_800B4800",
+    "address": 2148222976,
+    "size": 220
+  },
+  {
+    "name": "func_800B6AA8",
+    "address": 2148231848,
+    "size": 204
+  },
+  {
+    "name": "func_800B6B74",
+    "address": 2148232052,
+    "size": 176
+  },
+  {
+    "name": "func_800B6E14",
+    "address": 2148232724,
+    "size": 208
+  },
+  {
+    "name": "func_800B6EE4",
+    "address": 2148232932,
+    "size": 372
+  },
+  {
+    "name": "func_800B7438",
+    "address": 2148234296,
+    "size": 132
+  },
+  {
+    "name": "func_800B74BC",
+    "address": 2148234428,
+    "size": 248
+  },
+  {
+    "name": "func_800B7B1C",
+    "address": 2148236060,
+    "size": 112
+  },
+  {
+    "name": "func_800B7B8C",
+    "address": 2148236172,
+    "size": 120
+  },
+  {
+    "name": "func_800B7EC4",
+    "address": 2148236996,
+    "size": 180
+  },
+  {
+    "name": "func_800BA620",
+    "address": 2148247072,
+    "size": 156
+  },
+  {
+    "name": "func_800BAE78",
+    "address": 2148249208,
+    "size": 136
+  }
+]
